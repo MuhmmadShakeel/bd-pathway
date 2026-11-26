@@ -1,0 +1,83 @@
+{
+  "type": "illustrative_interactive_demo",
+  "show_disclosure_on_all_stages": true,
+  "disclosure": "Illustrative workflow — not a live client campaign or autonomous agent run.",
+  "scenarios": [
+    "IT services agency",
+    "US content editing agency",
+    "International multi-division business",
+    "Freelancer profile and proposals"
+  ],
+  "stages": [
+    {
+      "id": "brief",
+      "title": "Client Brief",
+      "ai_assistance": "User chooses a fictional client profile and target goal",
+      "human_responsibility": "Human reviews the scenario boundaries",
+      "example_output": "No real client data"
+    },
+    {
+      "id": "market",
+      "title": "Market & Offer Review",
+      "ai_assistance": "AI may draft a structured research outline",
+      "human_responsibility": "Human validates sources and decides which markets/offer details are credible",
+      "example_output": "Draft market questions"
+    },
+    {
+      "id": "icp",
+      "title": "ICP & Prospect Research",
+      "ai_assistance": "AI may organize target-account and segment signals",
+      "human_responsibility": "Human verifies roles, data quality and contact permissions",
+      "example_output": "Illustrative ICP outline"
+    },
+    {
+      "id": "messaging",
+      "title": "Messaging & Campaign Planning",
+      "ai_assistance": "AI may draft versions of outreach messages",
+      "human_responsibility": "Human approves any claim, sender, targeting and opt-out approach",
+      "example_output": "Example outreach draft"
+    },
+    {
+      "id": "review",
+      "title": "Human Approval Gate",
+      "ai_assistance": "Assistance pauses for fact and compliance checks",
+      "human_responsibility": "Named human reviewer authorizes action",
+      "example_output": "Approval checkpoint, not simulated real-world permission"
+    },
+    {
+      "id": "conversation",
+      "title": "Outreach & Conversation Support",
+      "ai_assistance": "Example sequence of messages and responses",
+      "human_responsibility": "No live messages are sent; humans own real replies and negotiation",
+      "example_output": "Sample qualification handoff"
+    },
+    {
+      "id": "crm",
+      "title": "CRM & Follow-Up",
+      "ai_assistance": "AI may suggest notes and next actions",
+      "human_responsibility": "Human validates CRM entries, ownership and due dates",
+      "example_output": "Synthetic pipeline record"
+    },
+    {
+      "id": "report",
+      "title": "Reporting & Improvement",
+      "ai_assistance": "AI may summarize fictional funnel definitions",
+      "human_responsibility": "Human validates calculations and signs off reported metrics",
+      "example_output": "Illustrative report without fabricated outcome claims"
+    }
+  ],
+  "controls": [
+    "choose scenario",
+    "next",
+    "back",
+    "pause",
+    "restart",
+    "jump to stage",
+    "read textual alternative"
+  ],
+  "forbidden": [
+    "real_send",
+    "fake_live_logs",
+    "unapproved_numeric_outcomes"
+  ]
+}

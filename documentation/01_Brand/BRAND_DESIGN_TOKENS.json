@@ -1,0 +1,41 @@
+{
+  "brand": "The BD Pathway",
+  "mark": "owner supplied BD Pathway (2).png",
+  "logo_primary_blue": "#1791C8",
+  "logo_primary_grey": "#666666",
+  "semantic": {
+    "ink": "#172633",
+    "body": "#354752",
+    "bg": "#FFFFFF",
+    "muted_bg": "#F3F7FA",
+    "border": "#DDE7EC",
+    "link_blue": "#0E709E",
+    "button_blue": "#0B628B",
+    "focus": "#005A87",
+    "positive": "#1B8067",
+    "warning": "#A66A10"
+  },
+  "typography": {
+    "heading": "Inter or Manrope, fallback system-ui",
+    "body": "Inter or system-ui",
+    "mobile_body_min_px": 16
+  },
+  "layout": {
+    "max_width_px": 1200,
+    "spacing_base_px": 8,
+    "breakpoints_px": [
+      360,
+      390,
+      768,
+      1024,
+      1440
+    ]
+  },
+  "rules": [
+    "Use original logo; do not use prior green variant",
+    "No fake client statistics or illustrative charts without demo label",
+    "Use real CTA destinations only",
+    "Check button/text contrast WCAG AA",
+    "Respect reduced motion and keyboard access"
+  ]
+}

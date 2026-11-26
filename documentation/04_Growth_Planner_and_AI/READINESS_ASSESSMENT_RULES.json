@@ -1,0 +1,250 @@
+{
+  "version": "1.0",
+  "type": "illustrative_rule_based_assessment",
+  "audience": "business",
+  "purpose": "Service readiness conversation starter; not a third-party audit, financial prognosis or guaranteed result",
+  "scale": {
+    "0": "Not established",
+    "1": "Partly established",
+    "2": "Documented and usable"
+  },
+  "questions": [
+    {
+      "id": "offer_clarity",
+      "dimension": "Offer definition",
+      "question": "Can you explain the current paid offer and its main customer benefit?",
+      "weight": 3,
+      "answers": [
+        {
+          "score": 0,
+          "label": "No defined offer yet"
+        },
+        {
+          "score": 1,
+          "label": "Offer exists but scope/pricing is unclear"
+        },
+        {
+          "score": 2,
+          "label": "Offer, deliverables and pricing ownership are documented"
+        }
+      ]
+    },
+    {
+      "id": "ideal_buyer",
+      "dimension": "Ideal buyer",
+      "question": "How clearly have you defined the buyer and their problem?",
+      "weight": 3,
+      "answers": [
+        {
+          "score": 0,
+          "label": "No identified buyer"
+        },
+        {
+          "score": 1,
+          "label": "Broad sector or tentative audience"
+        },
+        {
+          "score": 2,
+          "label": "Specific buyer, problem and exclusions documented"
+        }
+      ]
+    },
+    {
+      "id": "sales_material",
+      "dimension": "Sales readiness",
+      "question": "Do you have approved materials supporting the offer?",
+      "weight": 2,
+      "answers": [
+        {
+          "score": 0,
+          "label": "No approved materials"
+        },
+        {
+          "score": 1,
+          "label": "Some draft materials"
+        },
+        {
+          "score": 2,
+          "label": "Approved service/product descriptions and evidence where applicable"
+        }
+      ]
+    },
+    {
+      "id": "delivery_capacity",
+      "dimension": "Delivery capacity",
+      "question": "Can your team reliably fulfil new contracts?",
+      "weight": 3,
+      "answers": [
+        {
+          "score": 0,
+          "label": "Capacity unknown"
+        },
+        {
+          "score": 1,
+          "label": "Limited but identified capacity"
+        },
+        {
+          "score": 2,
+          "label": "Capacity, owners and handoffs documented"
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "dimension": "Acquisition channels",
+      "question": "Are you using approved, measurable outreach channels?",
+      "weight": 2,
+      "answers": [
+        {
+          "score": 0,
+          "label": "No established channel"
+        },
+        {
+          "score": 1,
+          "label": "One informal or unmeasured channel"
+        },
+        {
+          "score": 2,
+          "label": "Channels, accounts and campaign rules documented"
+        }
+      ]
+    },
+    {
+      "id": "message_quality",
+      "dimension": "Outreach relevance",
+      "question": "Is the value proposition clear and appropriate for the buyer?",
+      "weight": 2,
+      "answers": [
+        {
+          "score": 0,
+          "label": "Generic or unreviewed messaging"
+        },
+        {
+          "score": 1,
+          "label": "Some tailored messages without a review process"
+        },
+        {
+          "score": 2,
+          "label": "Approved segmented messaging and review process"
+        }
+      ]
+    },
+    {
+      "id": "sales_owner",
+      "dimension": "Sales ownership",
+      "question": "Who handles qualified meetings and commercial decisions?",
+      "weight": 3,
+      "answers": [
+        {
+          "score": 0,
+          "label": "No clear owner"
+        },
+        {
+          "score": 1,
+          "label": "Owner exists but handoffs are inconsistent"
+        },
+        {
+          "score": 2,
+          "label": "Discovery/quote/negotiation owners and SLAs agreed"
+        }
+      ]
+    },
+    {
+      "id": "crm_hygiene",
+      "dimension": "CRM discipline",
+      "question": "Are leads and opportunities recorded consistently?",
+      "weight": 2,
+      "answers": [
+        {
+          "score": 0,
+          "label": "No consistent record"
+        },
+        {
+          "score": 1,
+          "label": "Spreadsheet or CRM with gaps"
+        },
+        {
+          "score": 2,
+          "label": "Defined stages, owner, status and next-action fields"
+        }
+      ]
+    },
+    {
+      "id": "follow_up",
+      "dimension": "Follow-up process",
+      "question": "How do you track and action interested leads?",
+      "weight": 2,
+      "answers": [
+        {
+          "score": 0,
+          "label": "Ad hoc follow-ups"
+        },
+        {
+          "score": 1,
+          "label": "Some reminders but no standard SLA"
+        },
+        {
+          "score": 2,
+          "label": "Documented follow-up rules, owners and escalation"
+        }
+      ]
+    },
+    {
+      "id": "measurement",
+      "dimension": "Performance tracking",
+      "question": "Can you review qualified activity and outcomes?",
+      "weight": 2,
+      "answers": [
+        {
+          "score": 0,
+          "label": "Little usable data"
+        },
+        {
+          "score": 1,
+          "label": "Some activity metrics"
+        },
+        {
+          "score": 2,
+          "label": "Defined funnel metrics, source attribution and reporting cadence"
+        }
+      ]
+    }
+  ],
+  "score_formula": "round(100 * sum(answerScore*questionWeight) / (2 * sum(questionWeight)))",
+  "bands": [
+    {
+      "min": 0,
+      "max": 39,
+      "label": "Foundation first",
+      "guidance": "Prioritize offer/ICP/ownership and basic tracking before scaled campaigns."
+    },
+    {
+      "min": 40,
+      "max": 69,
+      "label": "Developing process",
+      "guidance": "Focus on top readiness gaps; pilot only the channels the business can responsibly support."
+    },
+    {
+      "min": 70,
+      "max": 100,
+      "label": "Structured starting point",
+      "guidance": "Consider scoped managed execution after human validation of evidence, capacity and compliance."
+    }
+  ],
+  "critical_independent_gates": [
+    "offer not commercially available",
+    "delivery capacity unknown",
+    "regulated services without confirmed permission",
+    "no owner for pricing and customer delivery"
+  ],
+  "outputs": [
+    "readiness_percent",
+    "readiness_band",
+    "dimension_scores",
+    "top_three_improvement_actions",
+    "critical_gates",
+    "recommended_next_step",
+    "non_guarantee_disclosure"
+  ],
+  "privacy": "No names/emails required to calculate result; no external AI call or client data submission for instant scoring."
+}

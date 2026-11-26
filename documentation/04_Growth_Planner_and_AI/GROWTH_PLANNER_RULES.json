@@ -1,0 +1,115 @@
+{
+  "version": "standalone-2026-11-17",
+  "type": "rules_based_service_recommendation",
+  "email_required_before_result": false,
+  "source": "02_Services/46_SPECIALIST_SERVICE_PACKAGES.json",
+  "steps": [
+    {
+      "id": "identity",
+      "fields": [
+        "audience",
+        "industry",
+        "offer_type"
+      ]
+    },
+    {
+      "id": "goal",
+      "fields": [
+        "goal_primary",
+        "goal_secondary"
+      ]
+    },
+    {
+      "id": "readiness",
+      "fields": [
+        "offer_status",
+        "customer_value_known",
+        "delivery_capacity",
+        "closing_owner",
+        "current_channels",
+        "crm_readiness"
+      ]
+    },
+    {
+      "id": "market",
+      "fields": [
+        "target_markets",
+        "languages",
+        "compliance_flags"
+      ]
+    },
+    {
+      "id": "engagement",
+      "fields": [
+        "support_level",
+        "timeline",
+        "optional_budget_band"
+      ]
+    },
+    {
+      "id": "results",
+      "fields": [
+        "recommended_tier",
+        "service_ids",
+        "reason",
+        "roadmap",
+        "requirements",
+        "gates"
+      ]
+    }
+  ],
+  "goal_pillar": {
+    "leads": "Business Development & Lead Generation",
+    "sales": "Sales Enablement & Revenue Operations",
+    "gtm": "GTM Strategy & International Market Entry",
+    "partnerships": "Strategic Partnerships & Channel Development",
+    "marketing": "Marketing, Demand & Content",
+    "freelancing": "Freelancer & Individual Growth",
+    "training": "Training, Coaching & Consulting"
+  },
+  "rules": [
+    {
+      "when": "audience == individual",
+      "then": "route to individual IN/TR IDs only, regardless of selected goal; no B2B retainer or three-month managed plan"
+    },
+    {
+      "when": "offer_status != market_ready OR delivery_capacity not in [yes,limited]",
+      "then": "show readiness gate; recommend diagnostic/strategy first"
+    },
+    {
+      "when": "compliance flags include regulated finance/health OR industry selected is finance/healthcare",
+      "then": "show legal/license review gate before regulated promotion"
+    },
+    {
+      "when": "support_level == focused",
+      "then": "tier Launch (or scoped one-time offer)"
+    },
+    {
+      "when": "support_level == managed",
+      "then": "tier Growth"
+    },
+    {
+      "when": "support_level == full_cycle OR target_markets > 1",
+      "then": "tier Enterprise consideration subject to human fit"
+    },
+    {
+      "when": "goal_primary selected",
+      "then": "primary service category drawn from goal_pillar; choose 2-4 exact catalog IDs after relevance test"
+    }
+  ],
+  "result_fields": [
+    "recommended_tier",
+    "service_ids",
+    "rationale",
+    "three_month_plan",
+    "client_inputs",
+    "scope_caveats",
+    "consultation_cta"
+  ],
+  "forbidden": [
+    "unapproved_price",
+    "fake_pipeline_value",
+    "guaranteed_sales",
+    "automatic_legal_or_regulatory_approval"
+  ]
+}

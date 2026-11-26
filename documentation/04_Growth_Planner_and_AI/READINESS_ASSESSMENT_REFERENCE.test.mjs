@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {assessReadiness} from './READINESS_ASSESSMENT_REFERENCE.mjs';
+import {readFileSync} from 'node:fs';
+const r=JSON.parse(readFileSync(new URL('./READINESS_ASSESSMENT_RULES.json',import.meta.url)));
+test('10 defined questions',()=>assert.equal(r.questions.length,10));
+test('no readiness answers => zero',()=>assert.equal(assessReadiness({}).readiness_percent,0));
+test('full readiness answers => 100',()=>assert.equal(assessReadiness(Object.fromEntries(r.questions.map(q=>[q.id,2]))).readiness_percent,100));
+test('mixed readiness scores within bands',()=>assert.equal(assessReadiness(Object.fromEntries(r.questions.map(q=>[q.id,1]))).readiness_percent,50));
+test('no sales owner flags a human check',()=>assert.ok(assessReadiness({sales_owner:0}).critical_gates.length));
+test('regulated gate independent of high score',()=>assert.ok(assessReadiness(Object.fromEntries(r.questions.map(q=>[q.id,2])),['regulated services without confirmed permission']).critical_gates.length));
+test('bad score input clipped safely',()=>assert.equal(assessReadiness({offer_clarity:-500}).readiness_percent,0));

@@ -1,0 +1,2 @@
+import Image from "next/image";
+export default function ContactHero(){return <section className="photo-page-hero contact-photo-hero"><Image src="/images/8112165.webp" alt="" fill sizes="100vw" priority className="hero-background"/><div className="hero-shade"/><div className="container photo-page-copy" data-aos="fade-up"><h1>Let’s talk about what comes next.</h1><p>Whether you have a specific challenge or are still exploring your options, start with a little context about your goals.</p></div></section>}

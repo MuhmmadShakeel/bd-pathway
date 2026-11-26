@@ -1,0 +1,126 @@
+{
+  "business_enquiry": {
+    "required": [
+      "full_name",
+      "email",
+      "company_name",
+      "challenge",
+      "privacy_acknowledgement"
+    ],
+    "optional": [
+      "role",
+      "company_website",
+      "country",
+      "service_ids",
+      "tier",
+      "target_markets",
+      "current_channels",
+      "budget_range",
+      "start_timeline",
+      "source_url",
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_content"
+    ],
+    "submission": "POST /api/inquiries, HTTPS, server validation, rate limit, spam controls, idempotency key",
+    "success": "Persist record AND queue notification; only then show confirmation",
+    "consent": "privacy acknowledgement separate from unchecked marketing opt-in"
+  },
+  "individual_enquiry": {
+    "required": [
+      "full_name",
+      "email",
+      "challenge",
+      "privacy_acknowledgement"
+    ],
+    "optional": [
+      "platform",
+      "profile_url",
+      "experience_level",
+      "interest",
+      "target_role",
+      "country",
+      "utm_source"
+    ]
+  },
+  "statuses": [
+    "new",
+    "qualification-needed",
+    "discovery-scheduled",
+    "discovery-held",
+    "scope-proposal",
+    "commercial-review",
+    "won",
+    "closed-lost",
+    "hold"
+  ],
+  "analytics_events": [
+    "hero_business_cta_click",
+    "hero_individual_cta_click",
+    "package_card_click",
+    "requirements_form_started",
+    "business_form_submitted",
+    "individual_form_submitted",
+    "book_call_clicked",
+    "book_call_confirmed",
+    "resource_viewed"
+  ],
+  "storage_guidance": "Collect minimum necessary data; restrict role-based access; no PII in public analytics; encrypt and retain per approved policy.",
+  "planner_enquiry": {
+    "required": [
+      "full_name",
+      "email",
+      "privacy_acknowledgement",
+      "recommendation_ids"
+    ],
+    "optional": [
+      "company_name",
+      "goal_primary",
+      "target_markets",
+      "support_level",
+      "readiness_gates",
+      "source_url",
+      "utm_source",
+      "notes"
+    ],
+    "validation": "Recommendation IDs must be drawn from the canonical 46-service catalogue; validate client-provided answer fields on server, no guaranteed price"
+  },
+  "callback_request": {
+    "required": [
+      "full_name",
+      "email",
+      "preferred_time_window",
+      "privacy_acknowledgement"
+    ],
+    "optional": [
+      "company_name",
+      "timezone",
+      "purpose",
+      "phone",
+      "source_url",
+      "utm_source"
+    ],
+    "success": "Request received, NOT a confirmed meeting booking"
+  },
+  "submission_envelope": {
+    "version": "1",
+    "idempotency_key": "unique client-generated string verified server-side",
+    "type": [
+      "business",
+      "individual",
+      "planner",
+      "callback"
+    ],
+    "fields": "form-specific allowlisted fields only",
+    "privacy_acknowledged": "required boolean true",
+    "marketing_opt_in": "optional independent boolean default false",
+    "attribution": "allowlisted UTM and source path"
+  },
+  "provider_adapters": {
+    "email": "configured owner account; encrypted server-only credentials",
+    "crm": "verified account or durable queue with transparent status",
+    "booking": "verified provider URL or callback request fallback",
+    "analytics": "event-only; no PII or free-text answers"
+  }
+}

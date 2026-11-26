@@ -1,0 +1,2 @@
+import Image from "next/image";
+export default function AboutHero(){return <section className="photo-page-hero"><Image src="/images/6913339.webp" alt="" fill sizes="100vw" priority className="hero-background"/><div className="hero-shade"/><div className="container photo-page-copy" data-aos="fade-up"><h1>Better growth starts with a clearer path.</h1><p>We connect the thinking and the doing behind client acquisition, helping businesses and individuals move forward with purpose.</p></div></section>}

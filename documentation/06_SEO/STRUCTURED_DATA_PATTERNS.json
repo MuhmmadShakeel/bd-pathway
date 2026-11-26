@@ -1,0 +1,27 @@
+{
+  "organization": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "The BD Pathway",
+    "url": "REPLACE_WITH_VERIFIED_CANONICAL_URL",
+    "logo": "REPLACE_WITH_VERIFIED_LOGO_ASSET_URL",
+    "description": "Business development, sales, go-to-market, marketing and client acquisition services."
+  },
+  "breadcrumb_template": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "VERIFIED_CANONICAL_URL"
+      }
+    ]
+  },
+  "notes": [
+    "Example patterns only. Do not ship placeholder URLs to production.",
+    "Schema is optional and must match visible actual content.",
+    "No fabricated organization address, ratings, reviews, sameAs, tax IDs or employees."
+  ]
+}

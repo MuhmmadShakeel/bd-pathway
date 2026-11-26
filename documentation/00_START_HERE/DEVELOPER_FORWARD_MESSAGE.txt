@@ -1,0 +1,13 @@
+Hi,
+
+I'm sharing the final standalone development package for The BD Pathway website.
+
+Please develop our website **from scratch using only the enclosed ZIP**. You do not need access to, a link for, or reference to any earlier website. The brand guidelines, original logo, 89 route specifications and page copy, 46 specialist services, complete technical requirements, AI-assisted workflow, Growth Planner, SEO, form/CRM contracts, UI guidance and QA criteria are all provided.
+
+Start with 00_START_HERE/README_FIRST.md and BUILD_SOURCE_OF_TRUTH.md, then the master brief and engineering specification. You may use the included master AI prompt and 18 build prompts with your development tools.
+
+We require a premium, extremely fast, fully responsive, accessible and conversion-focused site. Please use a client-owned repository. Do not replace supplied business content with generic copy or fabricate results, testimonials, prices, phone numbers or legal information. Publish proof/legal/team pages only once approved.
+
+Please provide a working staging site, complete route and form tests, evidence of actual booking/CRM functionality or explicit blocked integration status, SEO and accessibility checks, performance measurements, security tests and full code/deployment handover.
+
+Thanks!

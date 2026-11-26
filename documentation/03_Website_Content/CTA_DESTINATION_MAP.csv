@@ -1,0 +1,113 @@
+route,cta_type,label,destination,status
+/,primary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/businesses,primary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/businesses,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/individuals,primary,Explore Individual Services,/services?pillar=freelancer-growth,filtered service directory; implement allowlisted pillar parameter
+/individuals,secondary,Request a Profile Review,/contact?audience=individual&intent=profile-review,explicit prefilled_form_navigation; developer must implement and E2E test
+/solutions,primary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/solutions,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/packages,primary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/packages,secondary,Request a Custom Proposal,/submit-requirements,real route; test deployed navigation
+/about,primary,Meet With Our Team,/book-call,explicit page_navigation; developer must implement and E2E test
+/about,secondary,Explore Our Process,/how-we-work,explicit page_navigation; developer must implement and E2E test
+/how-we-work,primary,Explore AI-Assisted Workflow,/ai-workflow-demo,real route; test deployed navigation
+/how-we-work,secondary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/contact,primary,Submit Your Request,/submit-requirements,real route; test deployed navigation
+/contact,secondary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/book-call,primary,Request a Callback,/book-call#callback-form,explicit scroll_to_callback_form; developer must implement and E2E test
+/book-call,secondary,Submit Requirements,/submit-requirements,real route; test deployed navigation
+/submit-requirements,primary,Send Requirements,/submit-requirements#requirements-form,explicit form_submit_action; developer must implement and E2E test
+/submit-requirements,secondary,Book a Call,/book-call,real route; test deployed navigation
+/profile-review,primary,Request a Review,/submit-requirements,real route; test deployed navigation
+/industries,primary,Explore Business Solutions,/submit-requirements,real route; test deployed navigation
+/industries,secondary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/faq,primary,Ask About Your Requirements,/submit-requirements,real route; test deployed navigation
+/resources,primary,Explore Solutions,/submit-requirements,real route; test deployed navigation
+/case-studies,primary,Discuss Your Project,/submit-requirements,real route; test deployed navigation
+/solutions/business-development,primary,Request a Tailored Scope,/submit-requirements,real route; test deployed navigation
+/solutions/sales-revops,primary,Request a Tailored Scope,/submit-requirements,real route; test deployed navigation
+/solutions/gtm-market-expansion,primary,Request a Tailored Scope,/submit-requirements,real route; test deployed navigation
+/solutions/strategic-partnerships,primary,Request a Tailored Scope,/submit-requirements,real route; test deployed navigation
+/solutions/marketing-demand,primary,Request a Tailored Scope,/submit-requirements,real route; test deployed navigation
+/solutions/freelancer-growth,primary,Request a Tailored Scope,/submit-requirements,real route; test deployed navigation
+/solutions/training-consulting,primary,Request a Tailored Scope,/submit-requirements,real route; test deployed navigation
+/packages/launch,primary,Submit Requirements,/submit-requirements,real route; test deployed navigation
+/packages/launch,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/packages/growth,primary,Submit Requirements,/submit-requirements,real route; test deployed navigation
+/packages/growth,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/packages/enterprise,primary,Submit Requirements,/submit-requirements,real route; test deployed navigation
+/packages/enterprise,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/services/b2b-prospect-research-and-icp-mapping,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/linkedin-outreach-management,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/cold-email-outreach,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/appointment-setting-and-sdr-support,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/multi-channel-outbound-campaign,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/upwork-and-marketplace-account-support-for-agencies,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/crm-setup-and-pipeline-design,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/sales-process-audit-and-playbook,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/managed-sales-pipeline-and-follow-ups,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/outsourced-sales-development-function,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/full-cycle-business-development-support,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/revenue-operations-and-reporting,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/gtm-readiness-audit,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/icp-segmentation-and-positioning-sprint,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/market-entry-and-international-expansion,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/new-offer-or-product-launch-gtm,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/gtm-advisory-retainer,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/strategic-partnership-sourcing,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/distributor-and-reseller-development,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/channel-partner-program-design,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/social-media-strategy-and-management,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/brand-messaging-and-content-production,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/content-marketing-and-seo-program,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/paid-advertising-planning-and-management,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/linkedin-personal-brand-founder-authority,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/demand-generation-campaign-strategy,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/upwork-profile-and-proposal-audit,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/marketplace-proposal-and-bidding-coaching,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/linkedin-and-remote-career-positioning,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/bd-mentorship-program,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/sales-team-training-and-sop-workshop,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/founder-leadership-bd-advisory,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/cold-calling-and-phone-prospecting,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/dormant-lead-reactivation,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/account-based-outreach-abm,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/sales-enablement-and-proposal-operations,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/crm-automation-and-lead-routing,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/market-opportunity-validation-sprint,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/competitive-intelligence-and-positioning,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/partner-enablement-and-channel-activation,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/email-marketing-and-lifecycle-nurture,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/landing-page-and-conversion-copy,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/social-creative-and-graphic-design,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/short-form-video-and-content-repurposing,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/marketing-analytics-and-performance-reporting,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/services/marketing-automation-and-campaign-operations,primary,Request a Custom Scope,/submit-requirements,real route; test deployed navigation
+/resources/how-to-define-a-b2b-ideal-customer-profile,primary,Explore Related Services,/services,real route; test deployed navigation
+/resources/how-to-build-a-b2b-outreach-system,primary,Explore Related Services,/services,real route; test deployed navigation
+/resources/outsourced-sdr-vs-in-house-sales-development,primary,Explore Related Services,/services,real route; test deployed navigation
+/resources/gtm-checklist-for-entering-a-new-country,primary,Explore Related Services,/services,real route; test deployed navigation
+/resources/crm-handoff-and-follow-up-sop,primary,Explore Related Services,/services,real route; test deployed navigation
+/ai-assisted-business-development,primary,Explore Workflow Demo,/ai-workflow-demo,real route; test deployed navigation
+/ai-assisted-business-development,secondary,Discuss an AI-Assisted Project,/submit-requirements,real route; test deployed navigation
+/ai-workflow-demo,primary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/ai-workflow-demo,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/growth-plan,primary,Start Your Plan,/growth-plan#planner-start,explicit start_planner_action; developer must implement and E2E test
+/growth-plan,secondary,Contact the Team,/contact,real route; test deployed navigation
+/growth-readiness-assessment,primary,Start Assessment,/submit-requirements,real route; test deployed navigation
+/growth-readiness-assessment,secondary,Book a Review,/book-call,real route; test deployed navigation
+/industries/it-services,primary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/industries/it-services,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/industries/agencies,primary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/industries/agencies,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/industries/startups,primary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/industries/startups,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/industries/consultants,primary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/industries/consultants,secondary,Book a Discovery Call,/book-call,real route; test deployed navigation
+/services,primary,Build Your Growth Plan,/growth-plan,real route; test deployed navigation
+/services,secondary,Submit Your Requirements,/submit-requirements,real route; test deployed navigation
+/team,primary,Contact the Team,/contact,real route; test deployed navigation
+/privacy,primary,Contact the Team,/contact,real route; test deployed navigation
+/terms,primary,Contact the Team,/contact,real route; test deployed navigation
+/thank-you,primary,Explore Services,/services,real route; test deployed navigation

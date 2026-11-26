@@ -1,0 +1,59 @@
+Category,Conversation-derived requirement,Implementation source,Status / limitation
+Company identity,"The BD Pathway name and Client Acquisition, Made Clear. tagline",00_START_HERE/BUILD_SOURCE_OF_TRUTH.md,Covered in design/brief
+Logo,"Use the supplied original grey/blue logo, not a green replacement",01_Brand/BD_Pathway_Original_Logo.png,Asset supplied; pixel verification
+Brand system,"Blue, grey, typography, responsive tokens, components",01_Brand/BRAND_DESIGN_TOKENS.json,Specified; live design acceptance pending
+Original business,Business Development & Client Acquisition core is central,00_START_HERE/BUILD_SOURCE_OF_TRUTH.md,Covered
+Audiences,Businesses and Individuals are separate entry paths,03_Website_Content/ALL_89_PAGE_RECORDS.json,Covered; implementation pending
+Business segments,"Agencies, IT services, startups, consultants, service businesses",03_Website_Content/ALL_89_PAGE_RECORDS.json,Covered
+Prospect research,"ICP mapping, B2B lists, decision makers",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+LinkedIn outreach,"Research, messaging, qualification and follow-ups",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Cold email,"Email outreach, tool and compliance boundaries",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Cold calling,"Phone prospecting support, agreed outreach",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Appointment setting,"Booking coordination, booked vs held distinction",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Dormant lead recovery,Reactivation and follow-up campaigns,02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Marketplace agency BD,Upwork account support for agencies,02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Individual marketplace,"Upwork, Fiverr, proposal/bidding/profile services",02_Services/OPTIONAL_SCOPED_CAPABILITIES_AND_BOUNDARIES.md,Covered; managed operation scoped separately
+Remote roles,LinkedIn and job application support,03_Website_Content/ALL_89_PAGE_RECORDS.json,Covered; no job guarantee
+BD mentorship,Mentorship and practical training,02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+CRM,"Pipeline stages, lead routing, follow-ups, reporting",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Sales and closing,"Discovery, proposal operations, negotiation support, handoffs",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Sales SOP and consulting,"Sales playbooks, process review and leadership advisory",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Go-to-market,"GTM audits, offer launch, positioning, market opportunity",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+International BD,"Market entry, target countries, languages and restrictions",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered; regulated gating
+Partnerships,"Distributor, alliance, channel sourcing and enablement",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Social marketing,"Social media strategy, design, brand content",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+SEO marketing,"Content SEO, analytics, unique service content",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered; actual ranking not guaranteed
+Paid ads,"Paid media planning and management, excluded ad spend",02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered; scope dependent
+Video marketing,Short video and content repurposing,02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Email nurture,Email marketing and lifecycle nurture,02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+Marketing operations,Campaign automation and performance tracking,02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Covered
+46 packages,46 specialist IDs exactly; tiering separate,02_Services/46_SPECIALIST_SERVICE_PACKAGES.json,Data verified
+Engagement tiers,"Launch, Growth, Enterprise",02_Services/ENGAGEMENT_LEVELS_AND_PRICE_LOGIC.md,Covered
+Custom pricing,"No fabricated price, requirements before quotation",02_Services/ENGAGEMENT_LEVELS_AND_PRICE_LOGIC.md,Covered
+Retainer & commission,Monthly retainer independent from optional performance commission,02_Services/SOW_AND_COMMERCIAL_TEMPLATE.md,Covered; contract approval required
+Three-month term,Initial managed B2B contract generally three months,02_Services/SOW_AND_COMMERCIAL_TEMPLATE.md,Covered
+50/50 payment,"50% first advance, balance with next advance, final settlement",02_Services/SOW_AND_COMMERCIAL_TEMPLATE.md,Covered
+Website content,89 canonical routes plus exact title/H1/sections,03_Website_Content/ALL_89_PAGE_RECORDS.json,Covered; 89 routes owner/editor gated
+Service catalogue,"Service-specific scope, deliverables, boundaries and FAQ",03_Website_Content/ALL_89_PAGE_RECORDS.json,"Revised, but final editorial approval still needed"
+Information architecture,"Solutions, services, audiences, packages, insights, contact",05_Engineering/FRONTEND_COMPONENTS_TEMPLATES_AND_INTERACTIONS.md,Covered
+Full UI design,"Reusable components, templates, responsive hierarchy",05_Engineering/FRONTEND_COMPONENTS_TEMPLATES_AND_INTERACTIONS.md,"Specified, not 89 final pixel-perfect screens"
+AI positioning,"AI-assisted, human-led, not imaginary autonomous agents",02_Services/AI_ASSISTED_DELIVERY_MAPPING.md,Covered
+AI tool visibility,ChatGPT/Claude and design prototyping use described without endorsement,03_Website_Content/ALL_89_PAGE_RECORDS.json,Draft copy based on conversation; management approval before publishing
+Agent-style demonstration,Illustrative interactive workflow with human review and controls,04_Growth_Planner_and_AI/AI_WORKFLOW_STAGES.json,Structured data; live implementation pending
+Estimator concept,Growth Plan Builder recommends scope not unapproved fees,04_Growth_Planner_and_AI/GROWTH_PLANNER_REFERENCE.mjs,Reference rules tested; real UI pending
+Readiness assessment,"10 weighted questions, transparent scoring and gates",04_Growth_Planner_and_AI/READINESS_ASSESSMENT_RULES.json,Specified and reference-tested
+Lead forms,"Business, individual, planner, callback submissions",05_Engineering/FORM_AND_CRM_DATA_CONTRACT.json,Specified; live backend pending
+Booking,Verified scheduler or honest callback fallback,05_Engineering/STANDALONE_PRODUCTION_ENGINEERING_SPEC.md,Specified; owner account pending
+CRM integration,"Saved leads, notifications, adapter, retries, error states",05_Engineering/STANDALONE_PRODUCTION_ENGINEERING_SPEC.md,Specified; owner credentials and live tests pending
+SEO,"Unique metadata, robots, sitemap, canonicals, schema, internal links",06_SEO/SEO_PAGE_MATRIX.csv,Static checked; live domain/index tests pending
+Speed,"Core Web Vitals targets, JS/image budgets, lazy widgets",05_Engineering/PERFORMANCE_AND_MOTION_BUDGETS.md,Targets specified; production measurement pending
+Accessibility,"WCAG 2.2 AA, keyboard, motion, focus, contrast",05_Engineering/ACCESSIBILITY_SECURITY_AND_COMPLIANCE.md,Specified; browser tests pending
+Security,"Rate limits, bot checks, PII, role access, secret handling",05_Engineering/ACCESSIBILITY_SECURITY_AND_COMPLIANCE.md,Specified; live testing pending
+International / multilingual,"Global English first, optional professionally reviewed translations",06_SEO/DETAILED_SEO_CHECKLIST.md,Covered; translations not commissioned
+No fake proof,"Testimonials, case studies, numbers and team gated",08_QA_and_Release/CONTENT_PUBLICATION_REVIEW_QUEUE.csv,Covered; owner evidence pending
+No prior website,Greenfield site independent of Lovable link/site code,00_START_HERE/README_FIRST.md,Covered; independently checked
+Developer build prompts,Master and sequential prompts,07_AI_Build_Prompts/18_SEQUENTIAL_BUILD_PROMPTS.md,Covered; actual code not yet created
+Preview,Static interaction concept reference,09_Design_Preview/OFFLINE_CONCEPT_PREVIEW.html,Reference only; not production
+Client-facing company profile,Shareable branded services overview,11_Client_Facing/BD_Pathway_Client_Facing_Company_and_Services_Profile.pdf,New reference PDF; no unverified contacts
+QA and acceptance,"Tests, screenshots, browser metrics, evidence and handover",08_QA_and_Release/FINAL_LAUNCH_ACCEPTANCE_MATRIX.md,Static QA pass; production gates remain
+Owner-controlled delivery,"Client-owned repo, staging, hosting, CMS and access",05_Engineering/IMPLEMENTATION_DECISIONS_AND_ASSUMPTIONS.md,Specified; deployment pending

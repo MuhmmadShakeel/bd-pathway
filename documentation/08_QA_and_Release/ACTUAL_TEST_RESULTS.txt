@@ -1,0 +1,183 @@
+FINAL INDEPENDENT RE-EXECUTION | 17 NOVEMBER 2026
+The following tests run against ZIP source specifications, not live production.
+
+$ python 08_QA_and_Release/check_handoff.py
+PASS 89 canonical pages
+PASS 46 unique services
+PASS every service has real route and matching SEO
+PASS 89 SEO records and accurate metadata
+PASS all page records with useful title, H1 and text
+PASS seven solution hubs
+PASS all CTA destinations resolve to local routes
+PASS all CTA source routes exist
+PASS CTA destination map populated
+PASS logo and brand design tokens present
+PASS gated legal/team/proof pages not approved
+PASS Growth Planner rules and test suite present
+PASS fresh-build source docs and master prompt present
+PASS no previous website URL/dependency
+
+14/14 checks passed
+
+
+$ python 08_QA_and_Release/FINAL_INDEPENDENT_QA.py
+PASS exactly 89 routes
+PASS exactly 46 services
+PASS all 46 service routes
+PASS 7 solution hubs
+PASS 3 package tier pages
+PASS 2 distinct audiences
+PASS all 89 SEO rows match
+PASS no SEO desc >160 or title >75
+PASS meta descriptions finish as complete phrases
+PASS all service page metadata matches package
+PASS all source CTA routes valid
+PASS all 112 CTA target routes valid
+PASS service-specific FAQ uniqueness
+PASS client-facing file included
+PASS all 4 form definitions included
+PASS 10 assessment questions with unique IDs
+PASS all readiness weights positive
+PASS 8-stage demo and visible simulated disclaimer
+PASS service data not restricted to B2B
+PASS logo original and tight crop present
+PASS correct core brand and color
+PASS no old path typo
+PASS human readable content says 89
+PASS gated legal and proof pages
+PASS no old URL in text files
+PASS SOW preserves 50 percent advance payment mechanics
+PASS source traceability >50 requirements
+PASS AI supports, human approves
+PASS architecture and component templates present
+PASS growth planner reference tests present
+
+30/30 extended static checks passed
+
+
+$ node --test 04_Growth_Planner_and_AI/GROWTH_PLANNER_REFERENCE.test.mjs 04_Growth_Planner_and_AI/READINESS_ASSESSMENT_REFERENCE.test.mjs
+TAP version 13
+# Subtest: individual gets individual services not retainer
+ok 1 - individual gets individual services not retainer
+  ---
+  duration_ms: 1.137878
+  type: 'test'
+  ...
+# Subtest: managed leads maps to Growth and canonical IDs
+ok 2 - managed leads maps to Growth and canonical IDs
+  ---
+  duration_ms: 0.293994
+  type: 'test'
+  ...
+# Subtest: not ready triggers human discovery
+ok 3 - not ready triggers human discovery
+  ---
+  duration_ms: 0.119881
+  type: 'test'
+  ...
+# Subtest: regulated shows licensing gate
+ok 4 - regulated shows licensing gate
+  ---
+  duration_ms: 0.678264
+  type: 'test'
+  ...
+# Subtest: multi-market enterprise, no fake commercial price
+ok 5 - multi-market enterprise, no fake commercial price
+  ---
+  duration_ms: 0.133131
+  type: 'test'
+  ...
+# Subtest: individual with business GTM selected still recommends individual-only services
+ok 6 - individual with business GTM selected still recommends individual-only services
+  ---
+  duration_ms: 0.127943
+  type: 'test'
+  ...
+# Subtest: individual with sales goal stays in personal/mentorship scope
+ok 7 - individual with sales goal stays in personal/mentorship scope
+  ---
+  duration_ms: 0.098409
+  type: 'test'
+  ...
+# Subtest: market-ready with unknown delivery capacity is not launch-ready
+ok 8 - market-ready with unknown delivery capacity is not launch-ready
+  ---
+  duration_ms: 0.087853
+  type: 'test'
+  ...
+# Subtest: industry financial_services triggers review even without manually checked flag
+ok 9 - industry financial_services triggers review even without manually checked flag
+  ---
+  duration_ms: 0.358001
+  type: 'test'
+  ...
+# Subtest: industry healthcare triggers review even without manually checked flag
+ok 10 - industry healthcare triggers review even without manually checked flag
+  ---
+  duration_ms: 0.494467
+  type: 'test'
+  ...
+# Subtest: input malformed compliance_flags does not crash recommender
+ok 11 - input malformed compliance_flags does not crash recommender
+  ---
+  duration_ms: 0.195656
+  type: 'test'
+  ...
+# Subtest: missing or invalid catalogue rejects unsupported pricing logic
+ok 12 - missing or invalid catalogue rejects unsupported pricing logic
+  ---
+  duration_ms: 0.413795
+  type: 'test'
+  ...
+# Subtest: 10 defined questions
+ok 13 - 10 defined questions
+  ---
+  duration_ms: 0.626096
+  type: 'test'
+  ...
+# Subtest: no readiness answers => zero
+ok 14 - no readiness answers => zero
+  ---
+  duration_ms: 0.536761
+  type: 'test'
+  ...
+# Subtest: full readiness answers => 100
+ok 15 - full readiness answers => 100
+  ---
+  duration_ms: 0.30485
+  type: 'test'
+  ...
+# Subtest: mixed readiness scores within bands
+ok 16 - mixed readiness scores within bands
+  ---
+  duration_ms: 0.134243
+  type: 'test'
+  ...
+# Subtest: no sales owner flags a human check
+ok 17 - no sales owner flags a human check
+  ---
+  duration_ms: 0.271109
+  type: 'test'
+  ...
+# Subtest: regulated gate independent of high score
+ok 18 - regulated gate independent of high score
+  ---
+  duration_ms: 0.135404
+  type: 'test'
+  ...
+# Subtest: bad score input clipped safely
+ok 19 - bad score input clipped safely
+  ---
+  duration_ms: 0.162996
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 68.418867
+

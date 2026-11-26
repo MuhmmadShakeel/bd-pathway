@@ -1,0 +1,2182 @@
+[
+  {
+    "id": "BD01",
+    "name": "B2B Prospect Research & ICP Mapping",
+    "pillar": "Business Development & Lead Generation",
+    "pillar_slug": "business-development",
+    "status_source": "EXISTING core",
+    "buyer": "Service businesses building a prospect list",
+    "scope": "Segment definitions, ICP workshop, account criteria, enrichment and validation rules.",
+    "deliverables": "ICP sheet; target-account list; research notes; exclusion criteria.",
+    "exclusions": "CRM procurement; guaranteed contact accuracy.",
+    "kpis": "Accounts screened, record completeness, ICP fit.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "b2b-prospect-research-and-icp-mapping",
+    "url": "/services/b2b-prospect-research-and-icp-mapping",
+    "scope_list": [
+      "Segment definitions",
+      "ICP workshop",
+      "account criteria",
+      "enrichment and validation rules"
+    ],
+    "deliverable_list": [
+      "ICP sheet",
+      "target-account list",
+      "research notes",
+      "exclusion criteria"
+    ],
+    "kpi_list": [
+      "Accounts screened",
+      "record completeness",
+      "ICP fit"
+    ],
+    "meta_title": "B2B Prospect Research & ICP Mapping | The BD Pathway",
+    "meta_description": "B2B Prospect Research & ICP Mapping: Segment definitions; ICP workshop. Tailored scope and reporting after discovery.",
+    "short_description": "B2B Prospect Research & ICP Mapping: Segment definitions, ICP workshop, account criteria, enrichment and validation rules. Suitable for service businesses building a prospect list, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/linkedin-outreach-management",
+      "/services/cold-email-outreach",
+      "/services/appointment-setting-and-sdr-support"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "BD02",
+    "name": "LinkedIn Outreach Management",
+    "pillar": "Business Development & Lead Generation",
+    "pillar_slug": "business-development",
+    "status_source": "EXISTING core",
+    "buyer": "Teams using LinkedIn for B2B conversations",
+    "scope": "Profile positioning input, invite/message strategy, approved sequences, follow-up and response triage.",
+    "deliverables": "Target list; message variations; conversation log; qualified handoffs.",
+    "exclusions": "Unsafe automation; guaranteed meetings.",
+    "kpis": "Relevant accepts, replies, qualified conversations.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "linkedin-outreach-management",
+    "url": "/services/linkedin-outreach-management",
+    "scope_list": [
+      "Profile positioning input",
+      "invite/message strategy",
+      "approved sequences",
+      "follow-up and response triage"
+    ],
+    "deliverable_list": [
+      "Target list",
+      "message variations",
+      "conversation log",
+      "qualified handoffs"
+    ],
+    "kpi_list": [
+      "Relevant accepts",
+      "replies",
+      "qualified conversations"
+    ],
+    "meta_title": "LinkedIn Outreach Management | The BD Pathway",
+    "meta_description": "LinkedIn Outreach Management: Profile positioning input; invite/message strategy. Tailored scope and reporting after discovery.",
+    "short_description": "LinkedIn Outreach Management: Profile positioning input, invite/message strategy, approved sequences, follow-up and response triage. Suitable for teams using linkedin for b2b conversations, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/b2b-prospect-research-and-icp-mapping",
+      "/services/cold-email-outreach",
+      "/services/appointment-setting-and-sdr-support"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "BD03",
+    "name": "Cold Email Outreach",
+    "pillar": "Business Development & Lead Generation",
+    "pillar_slug": "business-development",
+    "status_source": "EXISTING core",
+    "buyer": "B2B businesses with compliant email setup",
+    "scope": "Targeting, domain readiness coordination, email copy, follow-ups, opt-out and reply handling.",
+    "deliverables": "Campaign brief; approved sequences; outreach log; monthly review.",
+    "exclusions": "Buying domains by default; compliance guarantees.",
+    "kpis": "Delivery, reply, positive response, opt-out.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "cold-email-outreach",
+    "url": "/services/cold-email-outreach",
+    "scope_list": [
+      "Targeting",
+      "domain readiness coordination",
+      "email copy",
+      "follow-ups",
+      "opt-out and reply handling"
+    ],
+    "deliverable_list": [
+      "Campaign brief",
+      "approved sequences",
+      "outreach log",
+      "monthly review"
+    ],
+    "kpi_list": [
+      "Delivery",
+      "reply",
+      "positive response",
+      "opt-out"
+    ],
+    "meta_title": "Cold Email Outreach | The BD Pathway",
+    "meta_description": "Cold Email Outreach: Targeting; domain readiness coordination. Tailored scope and reporting after discovery.",
+    "short_description": "Cold Email Outreach: Targeting, domain readiness coordination, email copy, follow-ups, opt-out and reply handling. Suitable for b2b businesses with compliant email setup, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/b2b-prospect-research-and-icp-mapping",
+      "/services/linkedin-outreach-management",
+      "/services/appointment-setting-and-sdr-support"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "BD04",
+    "name": "Appointment Setting & SDR Support",
+    "pillar": "Business Development & Lead Generation",
+    "pillar_slug": "business-development",
+    "status_source": "EXISTING core",
+    "buyer": "Businesses that close their own meetings",
+    "scope": "Qualify interested replies, coordinate calls, reminders, no-show re-engagement.",
+    "deliverables": "Booking criteria; meeting notes; CRM handoffs; status report.",
+    "exclusions": "Final closing; fixed meeting guarantees.",
+    "kpis": "Qualified held meetings, attendance, lead-to-meeting.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "appointment-setting-and-sdr-support",
+    "url": "/services/appointment-setting-and-sdr-support",
+    "scope_list": [
+      "Qualify interested replies",
+      "coordinate calls",
+      "reminders",
+      "no-show re-engagement"
+    ],
+    "deliverable_list": [
+      "Booking criteria",
+      "meeting notes",
+      "CRM handoffs",
+      "status report"
+    ],
+    "kpi_list": [
+      "Qualified held meetings",
+      "attendance",
+      "lead-to-meeting"
+    ],
+    "meta_title": "Appointment Setting & SDR Support | The BD Pathway",
+    "meta_description": "Appointment Setting & SDR Support: Qualify interested replies; coordinate calls. Tailored scope and reporting after discovery.",
+    "short_description": "Appointment Setting & SDR Support: Qualify interested replies, coordinate calls, reminders, no-show re-engagement. Suitable for businesses that close their own meetings, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/b2b-prospect-research-and-icp-mapping",
+      "/services/linkedin-outreach-management",
+      "/services/cold-email-outreach"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "BD05",
+    "name": "Multi-Channel Outbound Campaign",
+    "pillar": "Business Development & Lead Generation",
+    "pillar_slug": "business-development",
+    "status_source": "PROPOSED expanded",
+    "buyer": "B2B companies combining email, LinkedIn and calls",
+    "scope": "ICP, channel plan, coordinated sequences, CRM, reply routing, message testing.",
+    "deliverables": "Multi-channel playbook; pipeline; campaign reporting.",
+    "exclusions": "Unlimited messages or accounts.",
+    "kpis": "Positive conversations, qualified meetings, response quality.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "multi-channel-outbound-campaign",
+    "url": "/services/multi-channel-outbound-campaign",
+    "scope_list": [
+      "ICP",
+      "channel plan",
+      "coordinated sequences",
+      "CRM",
+      "reply routing",
+      "message testing"
+    ],
+    "deliverable_list": [
+      "Multi-channel playbook",
+      "pipeline",
+      "campaign reporting"
+    ],
+    "kpi_list": [
+      "Positive conversations",
+      "qualified meetings",
+      "response quality"
+    ],
+    "meta_title": "Multi-Channel Outbound Campaign | The BD Pathway",
+    "meta_description": "Multi-Channel Outbound Campaign for b2b companies combining email, linkedin and calls. Includes ICP; channel plan.",
+    "short_description": "Multi-Channel Outbound Campaign: ICP, channel plan, coordinated sequences, CRM, reply routing, message testing. Suitable for b2b companies combining email, linkedin and calls, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/b2b-prospect-research-and-icp-mapping",
+      "/services/linkedin-outreach-management",
+      "/services/cold-email-outreach"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "BD06",
+    "name": "Upwork & Marketplace Account Support for Agencies",
+    "pillar": "Business Development & Lead Generation",
+    "pillar_slug": "business-development",
+    "status_source": "EXISTING expertise / scope VERIFY",
+    "buyer": "Eligible service agencies pursuing platform enquiries",
+    "scope": "Profile audit, opportunity filtering, proposals, follow-ups, client messaging process.",
+    "deliverables": "Opportunity tracker; proposal library; application report.",
+    "exclusions": "Platform policy violations; guaranteed project awards.",
+    "kpis": "Qualified invitations, interviews, proposal response.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "upwork-and-marketplace-account-support-for-agencies",
+    "url": "/services/upwork-and-marketplace-account-support-for-agencies",
+    "scope_list": [
+      "Profile audit",
+      "opportunity filtering",
+      "proposals",
+      "follow-ups",
+      "client messaging process"
+    ],
+    "deliverable_list": [
+      "Opportunity tracker",
+      "proposal library",
+      "application report"
+    ],
+    "kpi_list": [
+      "Qualified invitations",
+      "interviews",
+      "proposal response"
+    ],
+    "meta_title": "Upwork Management for Agencies | The BD Pathway",
+    "meta_description": "Upwork & Marketplace Account Support for Agencies: Profile audit; opportunity filtering. Tailored scope and reporting after discovery.",
+    "short_description": "Upwork & Marketplace Account Support for Agencies: Profile audit, opportunity filtering, proposals, follow-ups, client messaging process. Suitable for eligible service agencies pursuing platform enquiries, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/b2b-prospect-research-and-icp-mapping",
+      "/services/linkedin-outreach-management",
+      "/services/cold-email-outreach"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "SA01",
+    "name": "CRM Setup & Pipeline Design",
+    "pillar": "Sales Enablement & Revenue Operations",
+    "pillar_slug": "sales-revops",
+    "status_source": "EXISTING CRM foundation",
+    "buyer": "Teams working from spreadsheets or inconsistent stages",
+    "scope": "Stage mapping, owner assignment, fields, pipeline rules, templates, adoption training.",
+    "deliverables": "CRM configuration brief; pipeline map; SOP; dashboard spec.",
+    "exclusions": "CRM license unless agreed; unsupported integrations.",
+    "kpis": "Lead completeness, overdue follow-ups, conversion rates.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "crm-setup-and-pipeline-design",
+    "url": "/services/crm-setup-and-pipeline-design",
+    "scope_list": [
+      "Stage mapping",
+      "owner assignment",
+      "fields",
+      "pipeline rules",
+      "templates",
+      "adoption training"
+    ],
+    "deliverable_list": [
+      "CRM configuration brief",
+      "pipeline map",
+      "SOP",
+      "dashboard spec"
+    ],
+    "kpi_list": [
+      "Lead completeness",
+      "overdue follow-ups",
+      "conversion rates"
+    ],
+    "meta_title": "CRM Setup & Pipeline Design | The BD Pathway",
+    "meta_description": "CRM Setup & Pipeline Design: Stage mapping; owner assignment. Tailored scope and reporting after discovery.",
+    "short_description": "CRM Setup & Pipeline Design: Stage mapping, owner assignment, fields, pipeline rules, templates, adoption training. Suitable for teams working from spreadsheets or inconsistent stages, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/sales-process-audit-and-playbook",
+      "/services/managed-sales-pipeline-and-follow-ups",
+      "/services/outsourced-sales-development-function"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "SA02",
+    "name": "Sales Process Audit & Playbook",
+    "pillar": "Sales Enablement & Revenue Operations",
+    "pillar_slug": "sales-revops",
+    "status_source": "PROPOSED packaged consulting",
+    "buyer": "Founders/teams with inconsistent discovery and follow-ups",
+    "scope": "Discovery flow, qualification, objection handling, follow-up and handoff review.",
+    "deliverables": "Process gap report; call templates; scripts; SLA draft.",
+    "exclusions": "Sales performance guarantee.",
+    "kpis": "Stage leakage, sales hygiene, adoption.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "sales-process-audit-and-playbook",
+    "url": "/services/sales-process-audit-and-playbook",
+    "scope_list": [
+      "Discovery flow",
+      "qualification",
+      "objection handling",
+      "follow-up and handoff review"
+    ],
+    "deliverable_list": [
+      "Process gap report",
+      "call templates",
+      "scripts",
+      "SLA draft"
+    ],
+    "kpi_list": [
+      "Stage leakage",
+      "sales hygiene",
+      "adoption"
+    ],
+    "meta_title": "Sales Process Audit & Playbook | The BD Pathway",
+    "meta_description": "Sales Process Audit & Playbook: Discovery flow; qualification. Tailored scope and reporting after discovery.",
+    "short_description": "Sales Process Audit & Playbook: Discovery flow, qualification, objection handling, follow-up and handoff review. Suitable for founders/teams with inconsistent discovery and follow-ups, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/crm-setup-and-pipeline-design",
+      "/services/managed-sales-pipeline-and-follow-ups",
+      "/services/outsourced-sales-development-function"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "SA03",
+    "name": "Managed Sales Pipeline & Follow-ups",
+    "pillar": "Sales Enablement & Revenue Operations",
+    "pillar_slug": "sales-revops",
+    "status_source": "EXISTING components",
+    "buyer": "Service businesses with active opportunities",
+    "scope": "Opportunity review, next steps, nurture cadence, meeting preparation and reporting.",
+    "deliverables": "Weekly opportunity tracker; follow-up calendar; management summary.",
+    "exclusions": "Pricing approval; signing on client behalf.",
+    "kpis": "Pipeline progression, no-show recovery, overdue actions.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "managed-sales-pipeline-and-follow-ups",
+    "url": "/services/managed-sales-pipeline-and-follow-ups",
+    "scope_list": [
+      "Opportunity review",
+      "next steps",
+      "nurture cadence",
+      "meeting preparation and reporting"
+    ],
+    "deliverable_list": [
+      "Weekly opportunity tracker",
+      "follow-up calendar",
+      "management summary"
+    ],
+    "kpi_list": [
+      "Pipeline progression",
+      "no-show recovery",
+      "overdue actions"
+    ],
+    "meta_title": "Managed Sales Pipeline & Follow-ups | The BD Pathway",
+    "meta_description": "Managed Sales Pipeline & Follow-ups: Opportunity review; next steps. Tailored scope and reporting after discovery.",
+    "short_description": "Managed Sales Pipeline & Follow-ups: Opportunity review, next steps, nurture cadence, meeting preparation and reporting. Suitable for service businesses with active opportunities, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/crm-setup-and-pipeline-design",
+      "/services/sales-process-audit-and-playbook",
+      "/services/outsourced-sales-development-function"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "SA04",
+    "name": "Outsourced Sales Development Function",
+    "pillar": "Sales Enablement & Revenue Operations",
+    "pillar_slug": "sales-revops",
+    "status_source": "PROPOSED managed delivery",
+    "buyer": "Agencies needing recurring prospect-to-meeting ownership",
+    "scope": "Assigned SDR capacity, prospecting, qualification, CRM, handoffs and coaching.",
+    "deliverables": "Assigned responsibilities; activity SLA; weekly report; QA log.",
+    "exclusions": "Automatic full-time staff unless contracted.",
+    "kpis": "Qualified pipeline, booked/held meetings, SLA compliance.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "outsourced-sales-development-function",
+    "url": "/services/outsourced-sales-development-function",
+    "scope_list": [
+      "Assigned SDR capacity",
+      "prospecting",
+      "qualification",
+      "CRM",
+      "handoffs and coaching"
+    ],
+    "deliverable_list": [
+      "Assigned responsibilities",
+      "activity SLA",
+      "weekly report",
+      "QA log"
+    ],
+    "kpi_list": [
+      "Qualified pipeline",
+      "booked/held meetings",
+      "SLA compliance"
+    ],
+    "meta_title": "Outsourced Sales Development Function | The BD Pathway",
+    "meta_description": "Outsourced Sales Development Function: Assigned SDR capacity; prospecting. Tailored scope and reporting after discovery.",
+    "short_description": "Outsourced Sales Development Function: Assigned SDR capacity, prospecting, qualification, CRM, handoffs and coaching. Suitable for agencies needing recurring prospect-to-meeting ownership, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/crm-setup-and-pipeline-design",
+      "/services/sales-process-audit-and-playbook",
+      "/services/managed-sales-pipeline-and-follow-ups"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "SA05",
+    "name": "Full-Cycle Business Development Support",
+    "pillar": "Sales Enablement & Revenue Operations",
+    "pillar_slug": "sales-revops",
+    "status_source": "PROPOSED enterprise scope",
+    "buyer": "Businesses needing discovery-to-close assistance",
+    "scope": "Buyer discovery, coordination, proposal support, negotiation assistance with approvals.",
+    "deliverables": "Opportunity plans; call notes; proposal coordination; close plans.",
+    "exclusions": "Legal signatures, client pricing authority, guaranteed wins.",
+    "kpis": "Qualified opportunity progression, proposals, closed revenue where verified.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "full-cycle-business-development-support",
+    "url": "/services/full-cycle-business-development-support",
+    "scope_list": [
+      "Buyer discovery",
+      "coordination",
+      "proposal support",
+      "negotiation assistance with approvals"
+    ],
+    "deliverable_list": [
+      "Opportunity plans",
+      "call notes",
+      "proposal coordination",
+      "close plans"
+    ],
+    "kpi_list": [
+      "Qualified opportunity progression",
+      "proposals",
+      "closed revenue where verified"
+    ],
+    "meta_title": "Full-Cycle Business Development Support | The BD Pathway",
+    "meta_description": "Full-Cycle Business Development Support: Buyer discovery; coordination. Tailored scope and reporting after discovery.",
+    "short_description": "Full-Cycle Business Development Support: Buyer discovery, coordination, proposal support, negotiation assistance with approvals. Suitable for businesses needing discovery-to-close assistance, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/crm-setup-and-pipeline-design",
+      "/services/sales-process-audit-and-playbook",
+      "/services/managed-sales-pipeline-and-follow-ups"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "SA06",
+    "name": "Revenue Operations & Reporting",
+    "pillar": "Sales Enablement & Revenue Operations",
+    "pillar_slug": "sales-revops",
+    "status_source": "PROPOSED specialized",
+    "buyer": "Teams needing process visibility and reliable data",
+    "scope": "CRM lifecycle definitions, attribution design, data hygiene, KPI dashboard specs.",
+    "deliverables": "Funnel definitions; field dictionary; management report; SLA matrix.",
+    "exclusions": "Promise of a specific CRM stack.",
+    "kpis": "Field hygiene, handoff speed, stage conversion.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "revenue-operations-and-reporting",
+    "url": "/services/revenue-operations-and-reporting",
+    "scope_list": [
+      "CRM lifecycle definitions",
+      "attribution design",
+      "data hygiene",
+      "KPI dashboard specs"
+    ],
+    "deliverable_list": [
+      "Funnel definitions",
+      "field dictionary",
+      "management report",
+      "SLA matrix"
+    ],
+    "kpi_list": [
+      "Field hygiene",
+      "handoff speed",
+      "stage conversion"
+    ],
+    "meta_title": "Revenue Operations & Reporting | The BD Pathway",
+    "meta_description": "Revenue Operations & Reporting: CRM lifecycle definitions; attribution design. Tailored scope and reporting after discovery.",
+    "short_description": "Revenue Operations & Reporting: CRM lifecycle definitions, attribution design, data hygiene, KPI dashboard specs. Suitable for teams needing process visibility and reliable data, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/crm-setup-and-pipeline-design",
+      "/services/sales-process-audit-and-playbook",
+      "/services/managed-sales-pipeline-and-follow-ups"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "GT01",
+    "name": "GTM Readiness Audit",
+    "pillar": "Go-to-Market & International Expansion",
+    "pillar_slug": "gtm-market-expansion",
+    "status_source": "PROPOSED",
+    "buyer": "Startups/new services preparing to sell",
+    "scope": "Offer readiness, buyer research, differentiation, channel feasibility and risks.",
+    "deliverables": "GTM scorecard; research gaps; prioritized action plan.",
+    "exclusions": "Demand proof without validation.",
+    "kpis": "Critical gaps resolved, positioning approval.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "gtm-readiness-audit",
+    "url": "/services/gtm-readiness-audit",
+    "scope_list": [
+      "Offer readiness",
+      "buyer research",
+      "differentiation",
+      "channel feasibility and risks"
+    ],
+    "deliverable_list": [
+      "GTM scorecard",
+      "research gaps",
+      "prioritized action plan"
+    ],
+    "kpi_list": [
+      "Critical gaps resolved",
+      "positioning approval"
+    ],
+    "meta_title": "GTM Readiness Audit | The BD Pathway",
+    "meta_description": "GTM Readiness Audit for startups/new services preparing to sell. Includes Offer readiness; buyer research.",
+    "short_description": "GTM Readiness Audit: Offer readiness, buyer research, differentiation, channel feasibility and risks. Suitable for startups/new services preparing to sell, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/icp-segmentation-and-positioning-sprint",
+      "/services/market-entry-and-international-expansion",
+      "/services/new-offer-or-product-launch-gtm"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "GT02",
+    "name": "ICP, Segmentation & Positioning Sprint",
+    "pillar": "Go-to-Market & International Expansion",
+    "pillar_slug": "gtm-market-expansion",
+    "status_source": "PROPOSED",
+    "buyer": "Teams with broad target market and weak message",
+    "scope": "Segment research, buyer pains, value proposition, messaging and channel hypotheses.",
+    "deliverables": "ICP matrix; positioning statement; messaging guide.",
+    "exclusions": "Guaranteed product-market fit.",
+    "kpis": "Positioning approval, buyer interviews, messaging tests.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "icp-segmentation-and-positioning-sprint",
+    "url": "/services/icp-segmentation-and-positioning-sprint",
+    "scope_list": [
+      "Segment research",
+      "buyer pains",
+      "value proposition",
+      "messaging and channel hypotheses"
+    ],
+    "deliverable_list": [
+      "ICP matrix",
+      "positioning statement",
+      "messaging guide"
+    ],
+    "kpi_list": [
+      "Positioning approval",
+      "buyer interviews",
+      "messaging tests"
+    ],
+    "meta_title": "ICP, Segmentation & Positioning Sprint | The BD Pathway",
+    "meta_description": "ICP, Segmentation & Positioning Sprint: Segment research; buyer pains. Tailored scope and reporting after discovery.",
+    "short_description": "ICP, Segmentation & Positioning Sprint: Segment research, buyer pains, value proposition, messaging and channel hypotheses. Suitable for teams with broad target market and weak message, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/gtm-readiness-audit",
+      "/services/market-entry-and-international-expansion",
+      "/services/new-offer-or-product-launch-gtm"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "GT03",
+    "name": "Market Entry & International Expansion",
+    "pillar": "Go-to-Market & International Expansion",
+    "pillar_slug": "gtm-market-expansion",
+    "status_source": "PROPOSED",
+    "buyer": "Companies evaluating overseas B2B markets",
+    "scope": "Market screens, competitor overview, routes to market, partner qualification criteria.",
+    "deliverables": "Country shortlist; market assumptions; risk register; entry workplan.",
+    "exclusions": "Legal/regulatory advice; confirmed market access.",
+    "kpis": "Qualified market selection, partner discussions.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "market-entry-and-international-expansion",
+    "url": "/services/market-entry-and-international-expansion",
+    "scope_list": [
+      "Market screens",
+      "competitor overview",
+      "routes to market",
+      "partner qualification criteria"
+    ],
+    "deliverable_list": [
+      "Country shortlist",
+      "market assumptions",
+      "risk register",
+      "entry workplan"
+    ],
+    "kpi_list": [
+      "Qualified market selection",
+      "partner discussions"
+    ],
+    "meta_title": "Market Entry & International Expansion | The BD Pathway",
+    "meta_description": "Market Entry & International Expansion: Market screens; competitor overview. Tailored scope and reporting after discovery.",
+    "short_description": "Market Entry & International Expansion: Market screens, competitor overview, routes to market, partner qualification criteria. Suitable for companies evaluating overseas b2b markets, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/gtm-readiness-audit",
+      "/services/icp-segmentation-and-positioning-sprint",
+      "/services/new-offer-or-product-launch-gtm"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "GT04",
+    "name": "New Offer or Product Launch GTM",
+    "pillar": "Go-to-Market & International Expansion",
+    "pillar_slug": "gtm-market-expansion",
+    "status_source": "PROPOSED",
+    "buyer": "Companies launching a B2B service or product",
+    "scope": "Launch objectives, channel plan, assets, outreach test and feedback loop.",
+    "deliverables": "Launch brief; campaign plan; pilot dashboard; iteration report.",
+    "exclusions": "Guaranteed adoption or launch revenue.",
+    "kpis": "Pilot response, qualified interest, learning milestones.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "new-offer-or-product-launch-gtm",
+    "url": "/services/new-offer-or-product-launch-gtm",
+    "scope_list": [
+      "Launch objectives",
+      "channel plan",
+      "assets",
+      "outreach test and feedback loop"
+    ],
+    "deliverable_list": [
+      "Launch brief",
+      "campaign plan",
+      "pilot dashboard",
+      "iteration report"
+    ],
+    "kpi_list": [
+      "Pilot response",
+      "qualified interest",
+      "learning milestones"
+    ],
+    "meta_title": "New Offer or Product Launch GTM | The BD Pathway",
+    "meta_description": "New Offer or Product Launch GTM: Launch objectives; channel plan. Tailored scope and reporting after discovery.",
+    "short_description": "New Offer or Product Launch GTM: Launch objectives, channel plan, assets, outreach test and feedback loop. Suitable for companies launching a b2b service or product, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/gtm-readiness-audit",
+      "/services/icp-segmentation-and-positioning-sprint",
+      "/services/market-entry-and-international-expansion"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "GT05",
+    "name": "GTM Advisory Retainer",
+    "pillar": "Go-to-Market & International Expansion",
+    "pillar_slug": "gtm-market-expansion",
+    "status_source": "PROPOSED",
+    "buyer": "Leadership teams needing ongoing strategic input",
+    "scope": "Planning sessions, hypotheses, review cadence, cross-team decision support.",
+    "deliverables": "Monthly recommendations; decision log; priority roadmap.",
+    "exclusions": "Unlimited strategic research.",
+    "kpis": "Decisions executed, experiment outcomes.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "gtm-advisory-retainer",
+    "url": "/services/gtm-advisory-retainer",
+    "scope_list": [
+      "Planning sessions",
+      "hypotheses",
+      "review cadence",
+      "cross-team decision support"
+    ],
+    "deliverable_list": [
+      "Monthly recommendations",
+      "decision log",
+      "priority roadmap"
+    ],
+    "kpi_list": [
+      "Decisions executed",
+      "experiment outcomes"
+    ],
+    "meta_title": "GTM Advisory Retainer | The BD Pathway",
+    "meta_description": "GTM Advisory Retainer for leadership teams needing ongoing strategic input. Includes Planning sessions; hypotheses.",
+    "short_description": "GTM Advisory Retainer: Planning sessions, hypotheses, review cadence, cross-team decision support. Suitable for leadership teams needing ongoing strategic input, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/gtm-readiness-audit",
+      "/services/icp-segmentation-and-positioning-sprint",
+      "/services/market-entry-and-international-expansion"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "PT01",
+    "name": "Strategic Partnership Sourcing",
+    "pillar": "Strategic Partnerships & Channels",
+    "pillar_slug": "strategic-partnerships",
+    "status_source": "PROPOSED",
+    "buyer": "Companies building B2B alliances",
+    "scope": "Partner criteria, mapping, outreach, introductions and diligence handoff.",
+    "deliverables": "Partner longlist/shortlist; outreach tracker; opportunity briefs.",
+    "exclusions": "Partnership deal guaranteed; legal evaluation.",
+    "kpis": "Relevant replies, qualified partner meetings.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "strategic-partnership-sourcing",
+    "url": "/services/strategic-partnership-sourcing",
+    "scope_list": [
+      "Partner criteria",
+      "mapping",
+      "outreach",
+      "introductions and diligence handoff"
+    ],
+    "deliverable_list": [
+      "Partner longlist/shortlist",
+      "outreach tracker",
+      "opportunity briefs"
+    ],
+    "kpi_list": [
+      "Relevant replies",
+      "qualified partner meetings"
+    ],
+    "meta_title": "Strategic Partnership Sourcing | The BD Pathway",
+    "meta_description": "Strategic Partnership Sourcing: Partner criteria; mapping. Tailored scope and reporting after discovery.",
+    "short_description": "Strategic Partnership Sourcing: Partner criteria, mapping, outreach, introductions and diligence handoff. Suitable for companies building b2b alliances, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/distributor-and-reseller-development",
+      "/services/channel-partner-program-design",
+      "/services/partner-enablement-and-channel-activation"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "PT02",
+    "name": "Distributor & Reseller Development",
+    "pillar": "Strategic Partnerships & Channels",
+    "pillar_slug": "strategic-partnerships",
+    "status_source": "PROPOSED",
+    "buyer": "Product companies with verified sellable offerings",
+    "scope": "Channel strategy, distributor profile, contact research, introductory meetings.",
+    "deliverables": "Territory shortlist; distributor pipeline; contact summaries.",
+    "exclusions": "Inventory ownership; regulated export permissions.",
+    "kpis": "Distributor fit, initiated conversations, agreements where verified.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "distributor-and-reseller-development",
+    "url": "/services/distributor-and-reseller-development",
+    "scope_list": [
+      "Channel strategy",
+      "distributor profile",
+      "contact research",
+      "introductory meetings"
+    ],
+    "deliverable_list": [
+      "Territory shortlist",
+      "distributor pipeline",
+      "contact summaries"
+    ],
+    "kpi_list": [
+      "Distributor fit",
+      "initiated conversations",
+      "agreements where verified"
+    ],
+    "meta_title": "Distributor & Reseller Development | The BD Pathway",
+    "meta_description": "Distributor & Reseller Development: Channel strategy; distributor profile. Tailored scope and reporting after discovery.",
+    "short_description": "Distributor & Reseller Development: Channel strategy, distributor profile, contact research, introductory meetings. Suitable for product companies with verified sellable offerings, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/strategic-partnership-sourcing",
+      "/services/channel-partner-program-design",
+      "/services/partner-enablement-and-channel-activation"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "PT03",
+    "name": "Channel Partner Program Design",
+    "pillar": "Strategic Partnerships & Channels",
+    "pillar_slug": "strategic-partnerships",
+    "status_source": "PROPOSED",
+    "buyer": "Teams planning a repeatable indirect sales model",
+    "scope": "Partner tiers, qualification, onboarding plan, enablement and tracking.",
+    "deliverables": "Partner playbook; onboarding checklist; scorecard.",
+    "exclusions": "Legal agreements drafted without counsel.",
+    "kpis": "Activation rate, partner pipeline visibility.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "channel-partner-program-design",
+    "url": "/services/channel-partner-program-design",
+    "scope_list": [
+      "Partner tiers",
+      "qualification",
+      "onboarding plan",
+      "enablement and tracking"
+    ],
+    "deliverable_list": [
+      "Partner playbook",
+      "onboarding checklist",
+      "scorecard"
+    ],
+    "kpi_list": [
+      "Activation rate",
+      "partner pipeline visibility"
+    ],
+    "meta_title": "Channel Partner Program Design | The BD Pathway",
+    "meta_description": "Channel Partner Program Design: Partner tiers; qualification. Tailored scope and reporting after discovery.",
+    "short_description": "Channel Partner Program Design: Partner tiers, qualification, onboarding plan, enablement and tracking. Suitable for teams planning a repeatable indirect sales model, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/strategic-partnership-sourcing",
+      "/services/distributor-and-reseller-development",
+      "/services/partner-enablement-and-channel-activation"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK01",
+    "name": "Social Media Strategy & Management",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "Existing social/content interest; VERIFY execution",
+    "buyer": "B2B founders and service businesses",
+    "scope": "Channel strategy, content pillars, calendar, approval workflow and publishing support.",
+    "deliverables": "Monthly calendar; approved posts; engagement report.",
+    "exclusions": "Guaranteed follower growth.",
+    "kpis": "Qualified engagement, content consistency.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "social-media-strategy-and-management",
+    "url": "/services/social-media-strategy-and-management",
+    "scope_list": [
+      "Channel strategy",
+      "content pillars",
+      "calendar",
+      "approval workflow and publishing support"
+    ],
+    "deliverable_list": [
+      "Monthly calendar",
+      "approved posts",
+      "engagement report"
+    ],
+    "kpi_list": [
+      "Qualified engagement",
+      "content consistency"
+    ],
+    "meta_title": "Social Media Strategy & Management | The BD Pathway",
+    "meta_description": "Social Media Strategy & Management: Channel strategy; content pillars. Tailored scope and reporting after discovery.",
+    "short_description": "Social Media Strategy & Management: Channel strategy, content pillars, calendar, approval workflow and publishing support. Suitable for b2b founders and service businesses, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/brand-messaging-and-content-production",
+      "/services/content-marketing-and-seo-program",
+      "/services/paid-advertising-planning-and-management"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK02",
+    "name": "Brand Messaging & Content Production",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "PROPOSED broader service",
+    "buyer": "Companies needing clearer brand presentation",
+    "scope": "Message framework, content briefs, copy, social designs and revisions.",
+    "deliverables": "Messaging guide; content batch; approved design assets.",
+    "exclusions": "Unlicensed imagery; full brand identity unless scoped.",
+    "kpis": "Content completion, revisions, engagement quality.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "brand-messaging-and-content-production",
+    "url": "/services/brand-messaging-and-content-production",
+    "scope_list": [
+      "Message framework",
+      "content briefs",
+      "copy",
+      "social designs and revisions"
+    ],
+    "deliverable_list": [
+      "Messaging guide",
+      "content batch",
+      "approved design assets"
+    ],
+    "kpi_list": [
+      "Content completion",
+      "revisions",
+      "engagement quality"
+    ],
+    "meta_title": "Brand Messaging & Content Production | The BD Pathway",
+    "meta_description": "Brand Messaging & Content Production: Message framework; content briefs. Tailored scope and reporting after discovery.",
+    "short_description": "Brand Messaging & Content Production: Message framework, content briefs, copy, social designs and revisions. Suitable for companies needing clearer brand presentation, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/content-marketing-and-seo-program",
+      "/services/paid-advertising-planning-and-management"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK03",
+    "name": "Content Marketing & SEO Program",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "PROPOSED; specialist capacity VERIFY",
+    "buyer": "Businesses pursuing search-led inbound",
+    "scope": "SEO audit, content mapping, briefs, on-page improvement and reporting.",
+    "deliverables": "Keyword-topic map; content briefs; technical issue log; reports.",
+    "exclusions": "Ranking guarantees; development implementation unless scoped.",
+    "kpis": "Organic impressions, quality traffic, conversions.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "content-marketing-and-seo-program",
+    "url": "/services/content-marketing-and-seo-program",
+    "scope_list": [
+      "SEO audit",
+      "content mapping",
+      "briefs",
+      "on-page improvement and reporting"
+    ],
+    "deliverable_list": [
+      "Keyword-topic map",
+      "content briefs",
+      "technical issue log",
+      "reports"
+    ],
+    "kpi_list": [
+      "Organic impressions",
+      "quality traffic",
+      "conversions"
+    ],
+    "meta_title": "Content Marketing & SEO Program | The BD Pathway",
+    "meta_description": "Content Marketing & SEO Program: SEO audit; content mapping. Tailored scope and reporting after discovery.",
+    "short_description": "Content Marketing & SEO Program: SEO audit, content mapping, briefs, on-page improvement and reporting. Suitable for businesses pursuing search-led inbound, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/brand-messaging-and-content-production",
+      "/services/paid-advertising-planning-and-management"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK04",
+    "name": "Paid Advertising Planning & Management",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "PROPOSED; ad access/expertise VERIFY",
+    "buyer": "Clients with approved spend and tracking",
+    "scope": "Campaign goals, audience, creative coordination, setup, conversion tracking and optimization.",
+    "deliverables": "Campaign plan; reporting; testing log.",
+    "exclusions": "Ad spend included; ROI guarantee; platform certifications unless verified.",
+    "kpis": "Qualified conversion cost, funnel contribution.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "paid-advertising-planning-and-management",
+    "url": "/services/paid-advertising-planning-and-management",
+    "scope_list": [
+      "Campaign goals",
+      "audience",
+      "creative coordination",
+      "setup",
+      "conversion tracking and optimization"
+    ],
+    "deliverable_list": [
+      "Campaign plan",
+      "reporting",
+      "testing log"
+    ],
+    "kpi_list": [
+      "Qualified conversion cost",
+      "funnel contribution"
+    ],
+    "meta_title": "Paid Advertising Planning & Management | The BD Pathway",
+    "meta_description": "Paid Advertising Planning & Management: Campaign goals; audience. Tailored scope and reporting after discovery.",
+    "short_description": "Paid Advertising Planning & Management: Campaign goals, audience, creative coordination, setup, conversion tracking and optimization. Suitable for clients with approved spend and tracking, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/brand-messaging-and-content-production",
+      "/services/content-marketing-and-seo-program"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK05",
+    "name": "LinkedIn Personal Brand / Founder Authority",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "Existing profile support + PROPOSED management",
+    "buyer": "Founders and sales leaders",
+    "scope": "Profile strategy, voice, editorial themes, posts, professional engagement guidance.",
+    "deliverables": "Profile recommendations; post calendar; content assets.",
+    "exclusions": "Fake engagement; guaranteed leads.",
+    "kpis": "Profile visits, qualified inbound, content replies.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "linkedin-personal-brand-founder-authority",
+    "url": "/services/linkedin-personal-brand-founder-authority",
+    "scope_list": [
+      "Profile strategy",
+      "voice",
+      "editorial themes",
+      "posts",
+      "professional engagement guidance"
+    ],
+    "deliverable_list": [
+      "Profile recommendations",
+      "post calendar",
+      "content assets"
+    ],
+    "kpi_list": [
+      "Profile visits",
+      "qualified inbound",
+      "content replies"
+    ],
+    "meta_title": "LinkedIn Personal Branding | The BD Pathway",
+    "meta_description": "LinkedIn Personal Brand / Founder Authority: Profile strategy; voice. Tailored scope and reporting after discovery.",
+    "short_description": "LinkedIn Personal Brand / Founder Authority: Profile strategy, voice, editorial themes, posts, professional engagement guidance. Suitable for founders and sales leaders, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/brand-messaging-and-content-production",
+      "/services/content-marketing-and-seo-program"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK06",
+    "name": "Demand Generation Campaign Strategy",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "PROPOSED",
+    "buyer": "B2B firms aligning marketing and sales",
+    "scope": "Audience, funnel, offer, campaign plan, attribution/handoff framework.",
+    "deliverables": "Campaign brief; nurture sequence; reporting framework.",
+    "exclusions": "Guaranteed MQLs/SQLs.",
+    "kpis": "Campaign-sourced conversations, conversion quality.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "demand-generation-campaign-strategy",
+    "url": "/services/demand-generation-campaign-strategy",
+    "scope_list": [
+      "Audience",
+      "funnel",
+      "offer",
+      "campaign plan",
+      "attribution/handoff framework"
+    ],
+    "deliverable_list": [
+      "Campaign brief",
+      "nurture sequence",
+      "reporting framework"
+    ],
+    "kpi_list": [
+      "Campaign-sourced conversations",
+      "conversion quality"
+    ],
+    "meta_title": "Demand Generation Campaign Strategy | The BD Pathway",
+    "meta_description": "Demand Generation Campaign Strategy: Audience; funnel. Tailored scope and reporting after discovery.",
+    "short_description": "Demand Generation Campaign Strategy: Audience, funnel, offer, campaign plan, attribution/handoff framework. Suitable for b2b firms aligning marketing and sales, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/brand-messaging-and-content-production",
+      "/services/content-marketing-and-seo-program"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "IN01",
+    "name": "Upwork Profile & Proposal Audit",
+    "pillar": "Freelancer & Professional Growth",
+    "pillar_slug": "freelancer-growth",
+    "status_source": "EXISTING",
+    "buyer": "Freelancers needing better positioning",
+    "scope": "Profile review, category fit, past proposal audit and rewrite direction.",
+    "deliverables": "Audit report; headline/overview suggestions; proposal framework.",
+    "exclusions": "Upwork awards guaranteed.",
+    "kpis": "Profile completeness, relevant response quality.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "upwork-profile-and-proposal-audit",
+    "url": "/services/upwork-profile-and-proposal-audit",
+    "scope_list": [
+      "Profile review",
+      "category fit",
+      "past proposal audit and rewrite direction"
+    ],
+    "deliverable_list": [
+      "Audit report",
+      "headline/overview suggestions",
+      "proposal framework"
+    ],
+    "kpi_list": [
+      "Profile completeness",
+      "relevant response quality"
+    ],
+    "meta_title": "Upwork Profile & Proposal Audit | The BD Pathway",
+    "meta_description": "Upwork Profile & Proposal Audit: Profile review; category fit. Tailored scope and reporting after discovery.",
+    "short_description": "Upwork Profile & Proposal Audit: Profile review, category fit, past proposal audit and rewrite direction. Suitable for freelancers needing better positioning, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/marketplace-proposal-and-bidding-coaching",
+      "/services/linkedin-and-remote-career-positioning"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "IN02",
+    "name": "Marketplace Proposal & Bidding Coaching",
+    "pillar": "Freelancer & Professional Growth",
+    "pillar_slug": "freelancer-growth",
+    "status_source": "EXISTING",
+    "buyer": "Freelancers applying to relevant opportunities",
+    "scope": "Job selection, proposal structure, practical feedback and tracking.",
+    "deliverables": "Proposal templates; job-fit checklist; review sessions.",
+    "exclusions": "Access to user account without approval.",
+    "kpis": "Application quality, response patterns.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "marketplace-proposal-and-bidding-coaching",
+    "url": "/services/marketplace-proposal-and-bidding-coaching",
+    "scope_list": [
+      "Job selection",
+      "proposal structure",
+      "practical feedback and tracking"
+    ],
+    "deliverable_list": [
+      "Proposal templates",
+      "job-fit checklist",
+      "review sessions"
+    ],
+    "kpi_list": [
+      "Application quality",
+      "response patterns"
+    ],
+    "meta_title": "Marketplace Proposal & Bidding Coaching | The BD Pathway",
+    "meta_description": "Marketplace Proposal & Bidding Coaching: Job selection; proposal structure. Tailored scope and reporting after discovery.",
+    "short_description": "Marketplace Proposal & Bidding Coaching: Job selection, proposal structure, practical feedback and tracking. Suitable for freelancers applying to relevant opportunities, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/upwork-profile-and-proposal-audit",
+      "/services/linkedin-and-remote-career-positioning"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "IN03",
+    "name": "LinkedIn & Remote Career Positioning",
+    "pillar": "Freelancer & Professional Growth",
+    "pillar_slug": "freelancer-growth",
+    "status_source": "EXISTING",
+    "buyer": "Remote professionals and individual BDs",
+    "scope": "Headline/about optimization, outreach strategy, application messaging.",
+    "deliverables": "Profile copy; networking templates; application workflow.",
+    "exclusions": "Employment placement guarantee.",
+    "kpis": "Relevant conversations, response quality.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "linkedin-and-remote-career-positioning",
+    "url": "/services/linkedin-and-remote-career-positioning",
+    "scope_list": [
+      "Headline/about optimization",
+      "outreach strategy",
+      "application messaging"
+    ],
+    "deliverable_list": [
+      "Profile copy",
+      "networking templates",
+      "application workflow"
+    ],
+    "kpi_list": [
+      "Relevant conversations",
+      "response quality"
+    ],
+    "meta_title": "LinkedIn & Remote Career Positioning | The BD Pathway",
+    "meta_description": "LinkedIn & Remote Career Positioning: Headline/about optimization; outreach strategy. Tailored scope and reporting after discovery.",
+    "short_description": "LinkedIn & Remote Career Positioning: Headline/about optimization, outreach strategy, application messaging. Suitable for remote professionals and individual bds, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/upwork-profile-and-proposal-audit",
+      "/services/marketplace-proposal-and-bidding-coaching"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "TR01",
+    "name": "BD Mentorship Program",
+    "pillar": "Training, Mentorship & Consulting",
+    "pillar_slug": "training-consulting",
+    "status_source": "EXISTING program concept",
+    "buyer": "Individuals building practical BD skills",
+    "scope": "Sessions, assignments, proposal/outreach review, call preparation.",
+    "deliverables": "Learning plan; templates; feedback; skills checkpoints.",
+    "exclusions": "Career/job guarantee.",
+    "kpis": "Completion, skills application.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "bd-mentorship-program",
+    "url": "/services/bd-mentorship-program",
+    "scope_list": [
+      "Sessions",
+      "assignments",
+      "proposal/outreach review",
+      "call preparation"
+    ],
+    "deliverable_list": [
+      "Learning plan",
+      "templates",
+      "feedback",
+      "skills checkpoints"
+    ],
+    "kpi_list": [
+      "Completion",
+      "skills application"
+    ],
+    "meta_title": "BD Mentorship Program | The BD Pathway",
+    "meta_description": "BD Mentorship Program: Sessions; assignments. Tailored scope and reporting after discovery.",
+    "short_description": "BD Mentorship Program: Sessions, assignments, proposal/outreach review, call preparation. Suitable for individuals building practical bd skills, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/sales-team-training-and-sop-workshop",
+      "/services/founder-leadership-bd-advisory"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "TR02",
+    "name": "Sales Team Training & SOP Workshop",
+    "pillar": "Training, Mentorship & Consulting",
+    "pillar_slug": "training-consulting",
+    "status_source": "PROPOSED business training",
+    "buyer": "Companies seeking process consistency",
+    "scope": "Discovery skills, follow-up, objection handling, CRM discipline, role play.",
+    "deliverables": "Session deck; scripts; SOP; assessment.",
+    "exclusions": "Guarantee that revenue increases.",
+    "kpis": "Attendance, practice scores, SOP adoption.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "sales-team-training-and-sop-workshop",
+    "url": "/services/sales-team-training-and-sop-workshop",
+    "scope_list": [
+      "Discovery skills",
+      "follow-up",
+      "objection handling",
+      "CRM discipline",
+      "role play"
+    ],
+    "deliverable_list": [
+      "Session deck",
+      "scripts",
+      "SOP",
+      "assessment"
+    ],
+    "kpi_list": [
+      "Attendance",
+      "practice scores",
+      "SOP adoption"
+    ],
+    "meta_title": "Sales Team Training & SOP Workshop | The BD Pathway",
+    "meta_description": "Sales Team Training & SOP Workshop: Discovery skills; follow-up. Tailored scope and reporting after discovery.",
+    "short_description": "Sales Team Training & SOP Workshop: Discovery skills, follow-up, objection handling, CRM discipline, role play. Suitable for companies seeking process consistency, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/bd-mentorship-program",
+      "/services/founder-leadership-bd-advisory"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "TR03",
+    "name": "Founder / Leadership BD Advisory",
+    "pillar": "Training, Mentorship & Consulting",
+    "pillar_slug": "training-consulting",
+    "status_source": "PROPOSED",
+    "buyer": "Founders building sales motion",
+    "scope": "Diagnostic, strategy sessions, metrics, coaching and accountability.",
+    "deliverables": "Decision log; 90-day plan; templates; review notes.",
+    "exclusions": "Unlimited operational delivery.",
+    "kpis": "Action completion, pipeline hygiene.",
+    "quote_basis": "Target markets, channels, deliverable counts, working hours, tooling and approval cycles; custom price after discovery.",
+    "slug": "founder-leadership-bd-advisory",
+    "url": "/services/founder-leadership-bd-advisory",
+    "scope_list": [
+      "Diagnostic",
+      "strategy sessions",
+      "metrics",
+      "coaching and accountability"
+    ],
+    "deliverable_list": [
+      "Decision log",
+      "90-day plan",
+      "templates",
+      "review notes"
+    ],
+    "kpi_list": [
+      "Action completion",
+      "pipeline hygiene"
+    ],
+    "meta_title": "Founder / Leadership BD Advisory | The BD Pathway",
+    "meta_description": "Founder / Leadership BD Advisory: Diagnostic; strategy sessions. Tailored scope and reporting after discovery.",
+    "short_description": "Founder / Leadership BD Advisory: Diagnostic, strategy sessions, metrics, coaching and accountability. Suitable for founders building sales motion, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/bd-mentorship-program",
+      "/services/sales-team-training-and-sop-workshop"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "BD07",
+    "name": "Cold Calling & Phone Prospecting",
+    "pillar": "Business Development & Lead Generation",
+    "pillar_slug": "business-development",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "B2B firms that need agreed telephone prospecting",
+    "scope": "Calling market/ICP, call scripts, compliant research, live calling, notes and handoffs",
+    "deliverables": "Call script, researched call list, disposition log, qualified handoffs",
+    "exclusions": "Telephony costs, call-volume guarantees or unauthorized recording",
+    "kpis": "Conversations, connects, qualified handoffs",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "cold-calling-and-phone-prospecting",
+    "url": "/services/cold-calling-and-phone-prospecting",
+    "scope_list": [
+      "Calling market/ICP",
+      "call scripts",
+      "compliant research",
+      "live calling",
+      "notes and handoffs"
+    ],
+    "deliverable_list": [
+      "Call script",
+      "researched call list",
+      "disposition log",
+      "qualified handoffs"
+    ],
+    "kpi_list": [
+      "Conversations",
+      "connects",
+      "qualified handoffs"
+    ],
+    "meta_title": "Cold Calling & Phone Prospecting | The BD Pathway",
+    "meta_description": "Cold Calling & Phone Prospecting: Calling market/ICP; call scripts. Tailored scope and reporting after discovery.",
+    "short_description": "Cold Calling & Phone Prospecting: Calling market/ICP, call scripts, compliant research, live calling, notes and handoffs. Suitable for b2b firms that need agreed telephone prospecting, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/b2b-prospect-research-and-icp-mapping",
+      "/services/linkedin-outreach-management",
+      "/services/cold-email-outreach"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "BD08",
+    "name": "Dormant Lead Reactivation",
+    "pillar": "Business Development & Lead Generation",
+    "pillar_slug": "business-development",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Teams with older opportunities or unresponsive enquiries",
+    "scope": "CRM segmentation, data cleanup, reactivation email/call sequences, lead status audit",
+    "deliverables": "Reactivation playbook, contact plan, revived opportunity tracker",
+    "exclusions": "Re-contacting suppressed contacts or guaranteeing reopens",
+    "kpis": "Reactivated conversations, sales-accepted opportunities",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "dormant-lead-reactivation",
+    "url": "/services/dormant-lead-reactivation",
+    "scope_list": [
+      "CRM segmentation",
+      "data cleanup",
+      "reactivation email/call sequences",
+      "lead status audit"
+    ],
+    "deliverable_list": [
+      "Reactivation playbook",
+      "contact plan",
+      "revived opportunity tracker"
+    ],
+    "kpi_list": [
+      "Reactivated conversations",
+      "sales-accepted opportunities"
+    ],
+    "meta_title": "Dormant Lead Reactivation | The BD Pathway",
+    "meta_description": "Dormant Lead Reactivation: CRM segmentation; data cleanup. Tailored scope and reporting after discovery.",
+    "short_description": "Dormant Lead Reactivation: CRM segmentation, data cleanup, reactivation email/call sequences, lead status audit. Suitable for teams with older opportunities or unresponsive enquiries, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/b2b-prospect-research-and-icp-mapping",
+      "/services/linkedin-outreach-management",
+      "/services/cold-email-outreach"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "BD09",
+    "name": "Account-Based Outreach (ABM)",
+    "pillar": "Business Development & Lead Generation",
+    "pillar_slug": "business-development",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "High-value B2B services seeking specific target accounts",
+    "scope": "Target account selection, buying-committee map, personalized content, coordinated outreach",
+    "deliverables": "Account plan, stakeholder map, personalized sequence, engagement report",
+    "exclusions": "Paid ABM software, unlimited research or guaranteed enterprise contracts",
+    "kpis": "Account engagement, qualified stakeholder conversations",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "account-based-outreach-abm",
+    "url": "/services/account-based-outreach-abm",
+    "scope_list": [
+      "Target account selection",
+      "buying-committee map",
+      "personalized content",
+      "coordinated outreach"
+    ],
+    "deliverable_list": [
+      "Account plan",
+      "stakeholder map",
+      "personalized sequence",
+      "engagement report"
+    ],
+    "kpi_list": [
+      "Account engagement",
+      "qualified stakeholder conversations"
+    ],
+    "meta_title": "Account-Based Outreach (ABM) | The BD Pathway",
+    "meta_description": "Account-Based Outreach (ABM): Target account selection; buying-committee map. Tailored scope and reporting after discovery.",
+    "short_description": "Account-Based Outreach (ABM): Target account selection, buying-committee map, personalized content, coordinated outreach. Suitable for high-value b2b services seeking specific target accounts, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/b2b-prospect-research-and-icp-mapping",
+      "/services/linkedin-outreach-management",
+      "/services/cold-email-outreach"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "SA07",
+    "name": "Sales Enablement & Proposal Operations",
+    "pillar": "Sales Enablement & Revenue Operations",
+    "pillar_slug": "sales-revops",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Teams needing consistent proposals and sales collateral",
+    "scope": "Proposal workflow, discovery templates, pitch decks, objection library, approval flow",
+    "deliverables": "Proposal kit, reusable templates, review checklist, handoff SOP",
+    "exclusions": "Independent legal drafting or signing authority",
+    "kpis": "Proposal turnaround, approval SLA, proposal quality",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "sales-enablement-and-proposal-operations",
+    "url": "/services/sales-enablement-and-proposal-operations",
+    "scope_list": [
+      "Proposal workflow",
+      "discovery templates",
+      "pitch decks",
+      "objection library",
+      "approval flow"
+    ],
+    "deliverable_list": [
+      "Proposal kit",
+      "reusable templates",
+      "review checklist",
+      "handoff SOP"
+    ],
+    "kpi_list": [
+      "Proposal turnaround",
+      "approval SLA",
+      "proposal quality"
+    ],
+    "meta_title": "Sales Enablement & Proposal Operations | The BD Pathway",
+    "meta_description": "Sales Enablement & Proposal Operations: Proposal workflow; discovery templates. Tailored scope and reporting after discovery.",
+    "short_description": "Sales Enablement & Proposal Operations: Proposal workflow, discovery templates, pitch decks, objection library, approval flow. Suitable for teams needing consistent proposals and sales collateral, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/crm-setup-and-pipeline-design",
+      "/services/sales-process-audit-and-playbook",
+      "/services/managed-sales-pipeline-and-follow-ups"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "SA08",
+    "name": "CRM Automation & Lead Routing",
+    "pillar": "Sales Enablement & Revenue Operations",
+    "pillar_slug": "sales-revops",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Teams with manual routing and missed follow-ups",
+    "scope": "Lead routing rules, notification design, workflow automation, stage rules, testing",
+    "deliverables": "Automation map, configured agreed workflows, QA results, admin SOP",
+    "exclusions": "Unlicensed paid integrations or unapproved automated decisions",
+    "kpis": "Routing completeness, response SLA, automation failure rate",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "crm-automation-and-lead-routing",
+    "url": "/services/crm-automation-and-lead-routing",
+    "scope_list": [
+      "Lead routing rules",
+      "notification design",
+      "workflow automation",
+      "stage rules",
+      "testing"
+    ],
+    "deliverable_list": [
+      "Automation map",
+      "configured agreed workflows",
+      "QA results",
+      "admin SOP"
+    ],
+    "kpi_list": [
+      "Routing completeness",
+      "response SLA",
+      "automation failure rate"
+    ],
+    "meta_title": "CRM Automation & Lead Routing | The BD Pathway",
+    "meta_description": "CRM Automation & Lead Routing: Lead routing rules; notification design. Tailored scope and reporting after discovery.",
+    "short_description": "CRM Automation & Lead Routing: Lead routing rules, notification design, workflow automation, stage rules, testing. Suitable for teams with manual routing and missed follow-ups, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/crm-setup-and-pipeline-design",
+      "/services/sales-process-audit-and-playbook",
+      "/services/managed-sales-pipeline-and-follow-ups"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "GT06",
+    "name": "Market Opportunity Validation Sprint",
+    "pillar": "Go-to-Market & International Expansion",
+    "pillar_slug": "gtm-market-expansion",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Founders evaluating a market before committing to outreach",
+    "scope": "Desk research, customer hypothesis, competitor scan, partner interview plan, go/no-go criteria",
+    "deliverables": "Validation brief, assumption register, market comparison, evidence-led recommendation",
+    "exclusions": "Primary research volume or guaranteed product-market fit",
+    "kpis": "Assumptions resolved, buyer evidence, decision readiness",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "market-opportunity-validation-sprint",
+    "url": "/services/market-opportunity-validation-sprint",
+    "scope_list": [
+      "Desk research",
+      "customer hypothesis",
+      "competitor scan",
+      "partner interview plan",
+      "go/no-go criteria"
+    ],
+    "deliverable_list": [
+      "Validation brief",
+      "assumption register",
+      "market comparison",
+      "evidence-led recommendation"
+    ],
+    "kpi_list": [
+      "Assumptions resolved",
+      "buyer evidence",
+      "decision readiness"
+    ],
+    "meta_title": "Market Opportunity Validation Sprint | The BD Pathway",
+    "meta_description": "Market Opportunity Validation Sprint: Desk research; customer hypothesis. Tailored scope and reporting after discovery.",
+    "short_description": "Market Opportunity Validation Sprint: Desk research, customer hypothesis, competitor scan, partner interview plan, go/no-go criteria. Suitable for founders evaluating a market before committing to outreach, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/gtm-readiness-audit",
+      "/services/icp-segmentation-and-positioning-sprint",
+      "/services/market-entry-and-international-expansion"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "GT07",
+    "name": "Competitive Intelligence & Positioning",
+    "pillar": "Go-to-Market & International Expansion",
+    "pillar_slug": "gtm-market-expansion",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Agencies and product firms refining competitive differentiation",
+    "scope": "Competitor selection, messaging comparison, offer benchmarking, claims validation",
+    "deliverables": "Competitor matrix, positioning map, suggested differentiation statements",
+    "exclusions": "Confidential competitor intelligence or legal opinion",
+    "kpis": "Completeness of competitive picture, validated positioning",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "competitive-intelligence-and-positioning",
+    "url": "/services/competitive-intelligence-and-positioning",
+    "scope_list": [
+      "Competitor selection",
+      "messaging comparison",
+      "offer benchmarking",
+      "claims validation"
+    ],
+    "deliverable_list": [
+      "Competitor matrix",
+      "positioning map",
+      "suggested differentiation statements"
+    ],
+    "kpi_list": [
+      "Completeness of competitive picture",
+      "validated positioning"
+    ],
+    "meta_title": "Competitive Intelligence | The BD Pathway",
+    "meta_description": "Competitive Intelligence & Positioning: Competitor selection; messaging comparison. Tailored scope and reporting after discovery.",
+    "short_description": "Competitive Intelligence & Positioning: Competitor selection, messaging comparison, offer benchmarking, claims validation. Suitable for agencies and product firms refining competitive differentiation, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/gtm-readiness-audit",
+      "/services/icp-segmentation-and-positioning-sprint",
+      "/services/market-entry-and-international-expansion"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "PT04",
+    "name": "Partner Enablement & Channel Activation",
+    "pillar": "Strategic Partnerships & Channels",
+    "pillar_slug": "strategic-partnerships",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Businesses that already have or intend to onboard partners",
+    "scope": "Partner ICP, program materials, outreach, onboarding flow, co-selling coordination",
+    "deliverables": "Partner handbook, onboarding checklist, activation pipeline",
+    "exclusions": "Partner contracts or third-party commission payments",
+    "kpis": "Partner readiness, meetings, activation milestones",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "partner-enablement-and-channel-activation",
+    "url": "/services/partner-enablement-and-channel-activation",
+    "scope_list": [
+      "Partner ICP",
+      "program materials",
+      "outreach",
+      "onboarding flow",
+      "co-selling coordination"
+    ],
+    "deliverable_list": [
+      "Partner handbook",
+      "onboarding checklist",
+      "activation pipeline"
+    ],
+    "kpi_list": [
+      "Partner readiness",
+      "meetings",
+      "activation milestones"
+    ],
+    "meta_title": "Partner Enablement & Channel Activation | The BD Pathway",
+    "meta_description": "Partner Enablement & Channel Activation: Partner ICP; program materials. Tailored scope and reporting after discovery.",
+    "short_description": "Partner Enablement & Channel Activation: Partner ICP, program materials, outreach, onboarding flow, co-selling coordination. Suitable for businesses that already have or intend to onboard partners, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/strategic-partnership-sourcing",
+      "/services/distributor-and-reseller-development",
+      "/services/channel-partner-program-design"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK07",
+    "name": "Email Marketing & Lifecycle Nurture",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Businesses managing opt-in lists and lifecycle communication",
+    "scope": "Audience segmentation, email content calendar, nurture sequences, consent/opt-out process",
+    "deliverables": "Email calendar, campaign copy, nurture flows, performance report",
+    "exclusions": "Purchased non-compliant lists or unapproved sending infrastructure",
+    "kpis": "Deliverability, engaged clicks, relevant conversions",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "email-marketing-and-lifecycle-nurture",
+    "url": "/services/email-marketing-and-lifecycle-nurture",
+    "scope_list": [
+      "Audience segmentation",
+      "email content calendar",
+      "nurture sequences",
+      "consent/opt-out process"
+    ],
+    "deliverable_list": [
+      "Email calendar",
+      "campaign copy",
+      "nurture flows",
+      "performance report"
+    ],
+    "kpi_list": [
+      "Deliverability",
+      "engaged clicks",
+      "relevant conversions"
+    ],
+    "meta_title": "Email Marketing & Lifecycle Nurture | The BD Pathway",
+    "meta_description": "Email Marketing & Lifecycle Nurture: Audience segmentation; email content calendar. Tailored scope and reporting after discovery.",
+    "short_description": "Email Marketing & Lifecycle Nurture: Audience segmentation, email content calendar, nurture sequences, consent/opt-out process. Suitable for businesses managing opt-in lists and lifecycle communication, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/brand-messaging-and-content-production",
+      "/services/content-marketing-and-seo-program"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK08",
+    "name": "Landing Page & Conversion Copy",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Teams running campaigns with poor enquiry flow",
+    "scope": "Offer/CTA audit, landing page structure, conversion copy, forms and message testing",
+    "deliverables": "Page copy, wireframe brief, event plan, A/B hypotheses",
+    "exclusions": "Development hosting or conversion-rate guarantees",
+    "kpis": "Qualified form conversion, CTA interaction, form completion",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "landing-page-and-conversion-copy",
+    "url": "/services/landing-page-and-conversion-copy",
+    "scope_list": [
+      "Offer/CTA audit",
+      "landing page structure",
+      "conversion copy",
+      "forms and message testing"
+    ],
+    "deliverable_list": [
+      "Page copy",
+      "wireframe brief",
+      "event plan",
+      "A/B hypotheses"
+    ],
+    "kpi_list": [
+      "Qualified form conversion",
+      "CTA interaction",
+      "form completion"
+    ],
+    "meta_title": "Landing Page & Conversion Copy | The BD Pathway",
+    "meta_description": "Landing Page & Conversion Copy: Offer/CTA audit; landing page structure. Tailored scope and reporting after discovery.",
+    "short_description": "Landing Page & Conversion Copy: Offer/CTA audit, landing page structure, conversion copy, forms and message testing. Suitable for teams running campaigns with poor enquiry flow, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/brand-messaging-and-content-production",
+      "/services/content-marketing-and-seo-program"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK09",
+    "name": "Social Creative & Graphic Design",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Brands requiring recurring visual campaign assets",
+    "scope": "Brand alignment, content themes, static graphics, carousel design, asset QA",
+    "deliverables": "Approved creative assets, source handoff, monthly creative register",
+    "exclusions": "Licensed stock assets without separate approval",
+    "kpis": "Asset approval turnaround, output quality",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "social-creative-and-graphic-design",
+    "url": "/services/social-creative-and-graphic-design",
+    "scope_list": [
+      "Brand alignment",
+      "content themes",
+      "static graphics",
+      "carousel design",
+      "asset QA"
+    ],
+    "deliverable_list": [
+      "Approved creative assets",
+      "source handoff",
+      "monthly creative register"
+    ],
+    "kpi_list": [
+      "Asset approval turnaround",
+      "output quality"
+    ],
+    "meta_title": "Social Creative & Graphic Design | The BD Pathway",
+    "meta_description": "Social Creative & Graphic Design: Brand alignment; content themes. Tailored scope and reporting after discovery.",
+    "short_description": "Social Creative & Graphic Design: Brand alignment, content themes, static graphics, carousel design, asset QA. Suitable for brands requiring recurring visual campaign assets, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/brand-messaging-and-content-production",
+      "/services/content-marketing-and-seo-program"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK10",
+    "name": "Short-Form Video & Content Repurposing",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Teams turning long-form content into short social assets",
+    "scope": "Source content assessment, content selections, script/hook editing, short clips, captions",
+    "deliverables": "Short videos, captions, publishing recommendations",
+    "exclusions": "On-location filming, voice talent or paid music licensing",
+    "kpis": "Approved content output, publishing cadence, audience engagement",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "short-form-video-and-content-repurposing",
+    "url": "/services/short-form-video-and-content-repurposing",
+    "scope_list": [
+      "Source content assessment",
+      "content selections",
+      "script/hook editing",
+      "short clips",
+      "captions"
+    ],
+    "deliverable_list": [
+      "Short videos",
+      "captions",
+      "publishing recommendations"
+    ],
+    "kpi_list": [
+      "Approved content output",
+      "publishing cadence",
+      "audience engagement"
+    ],
+    "meta_title": "Short-Form Video & Content Repurposing | The BD Pathway",
+    "meta_description": "Short-Form Video & Content Repurposing: Source content assessment; content selections. Tailored scope and reporting after discovery.",
+    "short_description": "Short-Form Video & Content Repurposing: Source content assessment, content selections, script/hook editing, short clips, captions. Suitable for teams turning long-form content into short social assets, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/brand-messaging-and-content-production",
+      "/services/content-marketing-and-seo-program"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK11",
+    "name": "Marketing Analytics & Performance Reporting",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Teams needing campaign measurement",
+    "scope": "Tracking audit, UTM plan, channel KPIs, dashboard design, periodic insights",
+    "deliverables": "Measurement framework, dashboard specification, recurring analysis",
+    "exclusions": "Guaranteed attribution accuracy without connected data",
+    "kpis": "Data completeness, actionable insights, reporting timeliness",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "marketing-analytics-and-performance-reporting",
+    "url": "/services/marketing-analytics-and-performance-reporting",
+    "scope_list": [
+      "Tracking audit",
+      "UTM plan",
+      "channel KPIs",
+      "dashboard design",
+      "periodic insights"
+    ],
+    "deliverable_list": [
+      "Measurement framework",
+      "dashboard specification",
+      "recurring analysis"
+    ],
+    "kpi_list": [
+      "Data completeness",
+      "actionable insights",
+      "reporting timeliness"
+    ],
+    "meta_title": "Marketing Analytics & Reporting | The BD Pathway",
+    "meta_description": "Marketing Analytics & Performance Reporting: Tracking audit; UTM plan. Tailored scope and reporting after discovery.",
+    "short_description": "Marketing Analytics & Performance Reporting: Tracking audit, UTM plan, channel KPIs, dashboard design, periodic insights. Suitable for teams needing campaign measurement, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/brand-messaging-and-content-production",
+      "/services/content-marketing-and-seo-program"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  },
+  {
+    "id": "MK12",
+    "name": "Marketing Automation & Campaign Operations",
+    "pillar": "Marketing, Brand & Demand Generation",
+    "pillar_slug": "marketing-demand",
+    "status_source": "MANAGEMENT-EXPANDED catalogue",
+    "buyer": "Businesses scaling approved marketing workflows",
+    "scope": "Audience flow mapping, campaign scheduling, lead scoring logic, CRM handoffs, testing",
+    "deliverables": "Workflow diagram, approved automations, QA results, SOP",
+    "exclusions": "Software fees, unauthorized personal-data enrichment",
+    "kpis": "Workflow success rate, lead routing SLA, opt-out handling",
+    "quote_basis": "Agreed scope, markets, channels, workload, operating hours, assets, tools, reporting and approvals; quote after discovery.",
+    "slug": "marketing-automation-and-campaign-operations",
+    "url": "/services/marketing-automation-and-campaign-operations",
+    "scope_list": [
+      "Audience flow mapping",
+      "campaign scheduling",
+      "lead scoring logic",
+      "CRM handoffs",
+      "testing"
+    ],
+    "deliverable_list": [
+      "Workflow diagram",
+      "approved automations",
+      "QA results",
+      "SOP"
+    ],
+    "kpi_list": [
+      "Workflow success rate",
+      "lead routing SLA",
+      "opt-out handling"
+    ],
+    "meta_title": "Marketing Automation & Campaign Operations | The BD Pathway",
+    "meta_description": "Marketing Automation & Campaign Operations: Audience flow mapping; campaign scheduling. Tailored scope and reporting after discovery.",
+    "short_description": "Marketing Automation & Campaign Operations: Audience flow mapping, campaign scheduling, lead scoring logic, CRM handoffs, testing. Suitable for businesses scaling approved marketing workflows, with a defined scope and measurable deliverables.",
+    "client_inputs": [
+      "A clear description of your offer and intended audience",
+      "Approved brand/product statements and contact authority",
+      "Access to required tools or channels as listed in the SOW",
+      "Timely reviews and responses to qualified opportunities"
+    ],
+    "crosslinks": [
+      "/services/social-media-strategy-and-management",
+      "/services/brand-messaging-and-content-production",
+      "/services/content-marketing-and-seo-program"
+    ],
+    "public_status": "catalogue-ready; activation subject to signed scope and assigned delivery owner",
+    "engagement": "Customized project or monthly retainer; exact arrangement set by scope"
+  }
+]

@@ -1,0 +1,21 @@
+Hi,
+
+I am sharing the final independent-QA-reviewed development handoff for The BD Pathway.
+
+Please build the website from scratch using only the attached archive. No prior website URL, repository or competitor page is required. This archive includes our official original logo, complete positioning, 46 services, 89 page content records, Launch/Growth/Enterprise scopes, marketing and individual-service coverage, AI-assisted human-led methodology, Growth Planner and Readiness Assessment logic, service catalogue, component and UI template specifications, SEO, forms, CRM/booking adapter requirements, performance budgets and production acceptance tests.
+
+READ FIRST:
+1. 00_START_HERE/README_FINAL_AUDITED.md
+2. 12_Audit_and_Traceability/FINAL_AUDIT_AND_GAP_REGISTER.md
+3. 00_START_HERE/BUILD_SOURCE_OF_TRUTH.md
+4. 03_Website_Content/ALL_89_PAGE_RECORDS.json and 02_Services/46_SPECIALIST_SERVICE_PACKAGES.json
+5. 05_Engineering and 04_Growth_Planner_and_AI specifications
+6. 08_QA_and_Release/FINAL_LAUNCH_ACCEPTANCE_MATRIX.md
+
+Please do not ask to recreate the business model, page copy or package catalogue. Implement the final canonical data, do not invent contacts, prices, testimonials, client results, legal claims or live autonomous AI features. Handle publication-gated content honestly.
+
+Before handover, provide a working staging environment, repository access, deployed route crawl, mobile/browser testing, actual form persistence/notification evidence, CRM/calendar tests where owner accounts are configured, analytics/SEO/accessibility checks, Lighthouse performance reports, documented security checks, backup/rollback and issue register with PASS/FAIL/BLOCKED evidence.
+
+Any items that require real company details, approvals or credentials should be listed separately rather than silently guessed.
+
+Thanks!
